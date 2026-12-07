@@ -14,6 +14,10 @@
 
 - [资源库](https://jiewuai.com/resources/)：百度网盘资源外链合集。
 
+## 教程
+
+- [教程](https://jiewuai.com/guides/)：工具用法教程与设计技巧。
+
 ## 其他
 
 - [关于](https://jiewuai.com/about/)
