@@ -1,0 +1,245 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const canonical = 'https://jiewuai.com/guides/wechat-image-guide/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: '引流图生成器完全教程：3 分钟做出一张防屏蔽的微信引流图',
+      description: '手把手教你用解悟 AI 引流图生成器把微信号做成带干扰元素的图片：选干扰模式、调强度、选背景色，8 步做出一张私信里不容易被平台拦截的引流图。',
+      datePublished: '2026-12-11',
+      dateModified: '2026-12-11',
+      inLanguage: 'zh-CN',
+      mainEntityOfPage: canonical,
+      author: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      publisher: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      image: 'https://jiewuai.com/images/guides/wechat-image-guide/tool-panorama.jpg',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '生成的引流图会被平台识别出来吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '没有 100% 的办法。干扰元素能大幅降低被识别的概率，但平台规则一直在变。做法是配合轮换、控制发送频率，别短时间内对大量陌生人狂发。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '引流图图片保存在哪里？安全吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '图片只在你的浏览器本地生成，不上传到任何服务器，关掉页面就没了。工具也不收集你的微信号，刷新页面后输入框就清空了。',
+          },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Base
+  title="引流图生成器完全教程：3 分钟做出一张防屏蔽的微信引流图"
+  description="手把手教你用解悟 AI 引流图生成器把微信号做成带干扰元素的图片：选干扰模式、调强度、选背景色，8 步做出一张私信里不容易被平台拦截的引流图，免费免注册、本地处理。"
+  activeNav="guides"
+  canonical={canonical}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/guides/">教程</a> / 引流图生成器完全教程</div>
+
+  <article class="article">
+    <h1>引流图生成器完全教程：3 分钟做出一张防屏蔽的微信引流图</h1>
+    <p class="meta">工具教程 · 2026-12-11 · 对应工具：<a href="/tools/wechat-image/">引流图生成器</a></p>
+
+    <p>在小红书、抖音私信里直接发微信号，十有八九会被系统吞掉——平台会审核私信文字、做 OCR 识别，微信号一出现就容易被拦截。</p>
+    <p>办法是把微信号做成图片发过去：图片里的文字机器不容易识别，人一眼却能看懂。解悟 AI 的引流图生成器就是干这个的——输入微信号，自动加上干扰元素，生成一张 600×600 的正方形图片，免费免注册，全程本地处理，不上传服务器。</p>
+
+    <figure>
+      <img src="/images/guides/wechat-image-guide/wechat-image-sample.svg" alt="引流图成品效果示意：微信号在正中间，上下是引导文字，背景有干扰线、Emoji 和噪点" width="600" height="600" loading="lazy" />
+      <figcaption>图中间是微信号，上下是引导文字，背景上有干扰线、Emoji 和噪点——人一眼能读出，机器却很难识别。</figcaption>
+    </figure>
+
+    <figure>
+      <img class="dm-shot" src="/images/guides/wechat-image-guide/dm-example.jpg" alt="实际私信聊天截图：生成的引流图发在聊天框里，头像与微信号已打码" width="720" height="1261" loading="lazy" />
+      <figcaption>实际发在私信里的样子：引流图直接出现在聊天框里，对方一眼就能看到微信号（头像与微信号已打码）。</figcaption>
+    </figure>
+
+    <h2>开始之前，准备两样东西</h2>
+    <ol>
+      <li><b>你的微信号</b>：建议用字母开头的短号，太长、符号太多的号在图上不好认。</li>
+      <li><b>一句引导文案</b>：比如“加我详聊”“备注来意秒通过”，告诉对方这张图是干什么的。</li>
+    </ol>
+
+    <h2>操作步骤</h2>
+    <figure>
+      <img src="/images/guides/wechat-image-guide/wechat-image-flow.svg" alt="引流图生成流程：输入微信号、选干扰、下载发送" loading="lazy" />
+    </figure>
+
+    <h3>第 1 步：打开引流图生成器</h3>
+    <p>打开解悟 AI 首页，进工具箱点“引流图生成器”，或直接访问 <a href="/tools/wechat-image/">jiewuai.com/tools/wechat-image/</a>。左侧控制面板，右侧实时预览，不用注册登录。</p>
+    <figure>
+      <img src="/images/guides/wechat-image-guide/tool-panorama.jpg" alt="引流图生成器工具页面全景：左侧控制面板，右侧实时预览" width="1280" height="980" loading="lazy" />
+      <figcaption>工具页面全景：左侧控制面板，右侧实时预览。</figcaption>
+    </figure>
+
+    <h3>第 2 步：输入微信号</h3>
+    <p>在“主要文字（微信号）”填入你的微信号，必填。页面默认是示例号 jiewu2026，记得换成你自己的。</p>
+    <p>输入后右侧预览立刻更新，微信号以大号粗体显示在图片正中间，每个字符的大小和位置略有不同——这也是防识别设计的一部分。</p>
+    <figure>
+      <img src="/images/guides/wechat-image-guide/preview-before-after.jpg" alt="输入微信号前后的预览对比：输入前中间是空的，输入后微信号出现在正中间" width="1140" height="634" loading="lazy" />
+      <figcaption>输入微信号前后的预览对比（示例号 jiewu2026）。</figcaption>
+    </figure>
+
+    <h3>第 3 步：写顶部和底部引导文字</h3>
+    <p>“顶部文字”和“底部文字”选填，但建议都写：顶部打招呼，比如“请看这里”；底部告诉对方下一步做什么，比如“+我详聊”。引导文字字号小一号、颜色稍淡，不会抢主文字的风头。</p>
+
+    <h3>第 4 步：选择干扰模式</h3>
+    <p>干扰模式决定图片上叠加什么样的防识别元素，一共有 5 种：</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>模式</th><th>效果</th><th>适合谁</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>混合模式（推荐）</td><td>干扰线 + Emoji + 噪点一起上</td><td>大多数人，直接用默认就行</td></tr>
+          <tr><td>干扰线</td><td>随机彩色细线划过画面</td><td>喜欢干净画面的</td></tr>
+          <tr><td>随机 Emoji</td><td>随机小表情散布在图中</td><td>想让图看起来活泼的</td></tr>
+          <tr><td>噪点</td><td>细小彩色圆点布满画面</td><td>追求隐蔽、不想太花哨的</td></tr>
+          <tr><td>无干扰</td><td>只有文字和背景</td><td>只想做一张好看的微信号卡片</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>新手直接用默认的混合模式，预览实时刷新，换一个看一眼再决定。</p>
+
+    <h3>第 5 步：调节干扰强度</h3>
+    <p>强度用滑块调节，10% 到 100%，默认 50%。太低防识别效果打折，太高微信号本身都快看不清。建议 40%–60%，先留默认 50%，不够再每次加 10%。</p>
+    <p>记住：<b>干扰是给机器看的，清晰是给人看的</b>。眯眼看一眼预览，一眼能读出微信号，强度就合适。</p>
+
+    <h3>第 6 步：选背景色</h3>
+    <p>背景色有 3 种：渐变背景（推荐）、浅色背景、深色背景。渐变从暖黄到粉再到浅蓝，在聊天列表里最显眼；浅色接近白色，干净正式；深色是深灰底配浅色字，晚上看不刺眼。选哪个看你的受众和风格，深色背景下文字会自动变浅，不用担心看不清。</p>
+    <figure>
+      <img src="/images/guides/wechat-image-guide/bg-styles.jpg" alt="三种背景色的预览并排对比：渐变背景、浅色背景、深色背景" width="1280" height="476" loading="lazy" />
+      <figcaption>三种背景色的预览并排对比。</figcaption>
+    </figure>
+
+    <h3>第 7 步：下载图片或复制图片</h3>
+    <p>满意后点右下角的按钮，二选一：<b>下载图片</b>保存为 wechat-image.png，随时发；<b>复制图片</b>直接进剪贴板，去聊天框粘贴发送。复制依赖浏览器剪贴板权限，点了没反应就改用下载再手动发。</p>
+
+    <h3>第 8 步：粘贴发送，收藏成表情</h3>
+    <p>在微信或小红书的聊天框里粘贴图片发送。对方长按图片可以“添加为表情”收藏——你也可以先发给文件传输助手收藏，之后在任何私信里点表情就能直接发，不用每次重新生成。</p>
+
+    <h2>实战技巧</h2>
+    <p><b>多做几张轮换用。</b> 每次生成时干扰元素的位置都是随机的，点几下强度滑块就能得到几张不一样的图。准备 3–5 张轮换发，比长期只发同一张更不容易被系统盯上。</p>
+    <p><b>文案别写得太像广告。</b> “加微信领资料”比“全网最低价，快加微信”安全得多。图只是载体，话术越像正常聊天，越不容易触发审核。也别在图里再放二维码——微信号文字加二维码，等于把引流意图写在脸上，只留微信号就够了。</p>
+
+    <h2>常见问题</h2>
+    <p><b>问：生成的图会被平台识别出来吗？</b></p>
+    <p>没有 100% 的办法。干扰元素能大幅降低被识别的概率，但平台规则一直在变。做法是配合轮换、控制发送频率，别短时间内对大量陌生人狂发。</p>
+    <p><b>问：图片保存在哪里？安全吗？</b></p>
+    <p>图片只在你的浏览器本地生成，不上传到任何服务器，关掉页面就没了。工具也不收集你的微信号，刷新页面后输入框就清空了。</p>
+
+    <h2>小结</h2>
+    <p>流程就三句话：填微信号，选干扰，下载发出去。第一次跟着 8 步走一遍，熟练后一分钟出一张图。关键是两个习惯：一次多做几张轮换用，文案写得像正常聊天。</p>
+    <p>现在就打开引流图生成器，做一张你自己的引流图：<a href="/tools/wechat-image/">https://jiewuai.com/tools/wechat-image/</a></p>
+
+    <hr />
+    <p class="next-note"><i>下一篇预告：小红书封面生成教程——3:4 封面模板怎么选配色、标题怎么写更容易被点开。</i></p>
+  </article>
+</Base>
+
+<style>
+  .article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 24px;
+  }
+  .article h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 12px 0 10px;
+  }
+  .article .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  .article h2 {
+    font-size: 21px;
+    margin: 36px 0 14px;
+  }
+  .article h3 {
+    font-size: 17px;
+    margin: 28px 0 10px;
+  }
+  .article p,
+  .article li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .article p {
+    margin: 0 0 14px;
+  }
+  .article b {
+    color: var(--fg);
+  }
+  .article ol {
+    padding-left: 22px;
+    margin: 0 0 14px;
+  }
+  .article figure {
+    margin: 20px 0;
+    text-align: center;
+  }
+  .article figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .article figure img.dm-shot {
+    max-width: 360px;
+  }
+  .article figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+  .article .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+  .article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .article th,
+  .article td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    line-height: 1.7;
+  }
+  .article th {
+    background: var(--card);
+    color: var(--fg);
+  }
+  .article td {
+    color: var(--muted);
+  }
+  .article hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 32px 0 18px;
+  }
+  .article .next-note {
+    font-size: 14px;
+  }
+</style>
