@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="引流图成品效果示意">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/><stop offset="0.5" stop-color="#fce7f3"/><stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g stroke-linecap="round" opacity="0.55">
+    <line x1="40" y1="90" x2="300" y2="30" stroke="#f59e0b" stroke-width="1.2"/>
+    <line x1="520" y1="60" x2="380" y2="180" stroke="#ec4899" stroke-width="1"/>
+    <line x1="30" y1="420" x2="220" y2="520" stroke="#3b82f6" stroke-width="1.2"/>
+    <line x1="560" y1="380" x2="430" y2="540" stroke="#10b981" stroke-width="1"/>
+    <line x1="90" y1="200" x2="180" y2="120" stroke="#8b5cf6" stroke-width="1"/>
+    <line x1="470" y1="250" x2="560" y2="180" stroke="#f97316" stroke-width="1"/>
+  </g>
+  <g font-size="22" opacity="0.5">
+    <text x="70" y="140">✨</text><text x="500" y="120">💖</text><text x="90" y="500">🌸</text>
+    <text x="510" y="470">⭐</text><text x="250" y="80">🎀</text><text x="420" y="540">🍀</text>
+  </g>
+  <g fill="#1f2937">
+    <circle cx="150" cy="180" r="1.5" fill="#f59e0b"/><circle cx="470" cy="300" r="1.5" fill="#ec4899"/>
+    <circle cx="90" cy="330" r="1.5" fill="#3b82f6"/><circle cx="380" cy="120" r="1.5" fill="#10b981"/>
+    <circle cx="300" cy="480" r="1.5" fill="#8b5cf6"/><circle cx="540" cy="200" r="1.5" fill="#f97316"/>
+  </g>
+  <text x="300" y="210" font-family="sans-serif" font-size="22" fill="#1f2937" opacity="0.65" text-anchor="middle">请看这里</text>
+  <text x="300" y="315" font-family="sans-serif" font-size="46" font-weight="bold" fill="#1f2937" text-anchor="middle" letter-spacing="4">jiewu2026</text>
+  <text x="300" y="390" font-family="sans-serif" font-size="20" fill="#1f2937" opacity="0.65" text-anchor="middle">+me+我</text>
+  <line x1="80" y1="550" x2="520" y2="550" stroke="#1f2937" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="300" y="585" font-family="sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">效果示意（手绘模拟图，非工具实拍）</text>
+</svg>
