@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 
-const { title, description, activeNav } = Astro.props;
+const { title, description, activeNav, canonical } = Astro.props;
 const pageTitle = title ? `${title} · jiewuai` : 'jiewuai · 免费在线图片工具';
 const pageDesc = description || '免费在线图片工具：引流图生成器、图片加噪点、二维码美化、小红书封面生成等，纯前端本地处理，免注册。';
 const year = new Date().getFullYear();
@@ -20,6 +20,8 @@ const year = new Date().getFullYear();
   <meta property="og:description" content={pageDesc} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="jiewuai" />
+  {canonical && <link rel="canonical" href={canonical} />}
+  {canonical && <meta property="og:url" content={canonical} />}
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-T221L2YXZF"></script>
   <script>
