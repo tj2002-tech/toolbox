@@ -17,6 +17,7 @@
 ## 教程
 
 - [教程](https://jiewuai.com/guides/)：工具用法教程与设计技巧。
+- [引流图生成器完全教程](https://jiewuai.com/guides/wechat-image-guide/)：3 分钟做出一张防屏蔽的微信引流图，8 步操作指南。
 
 ## 其他
 
