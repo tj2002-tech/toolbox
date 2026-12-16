@@ -20,6 +20,16 @@ const year = new Date().getFullYear();
   <meta property="og:description" content={pageDesc} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="jiewuai" />
+  {activeNav === 'home' && (
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'jiewuai',
+      url: 'https://jiewuai.com/',
+      description: pageDesc,
+      inLanguage: 'zh-CN',
+    })} />
+  )}
   {canonical && <link rel="canonical" href={canonical} />}
   {canonical && <meta property="og:url" content={canonical} />}
   <!-- Google tag (gtag.js) -->
