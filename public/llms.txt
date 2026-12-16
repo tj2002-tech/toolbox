@@ -23,3 +23,5 @@
 
 - [关于](https://jiewuai.com/about/)
 - [隐私政策](https://jiewuai.com/privacy/)
+
+完整索引（全站每一页的标题与摘要）：https://jiewuai.com/llms-full.txt
