@@ -1,0 +1,211 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const canonical = 'https://jiewuai.com/guides/xhs-cover-guide/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: '小红书封面生成教程：不用 PS，1 分钟做出点击率翻倍的 3:4 封面',
+      description: '手把手教你用解悟 AI 小红书封面生成器做 3:4 竖版封面：想好主副标题、选 4 种风格与 7 种配色、调字号，6 步下载 600×800 PNG，免费免注册、本地生成。',
+      datePublished: '2026-12-17',
+      dateModified: '2026-12-17',
+      inLanguage: 'zh-CN',
+      mainEntityOfPage: canonical,
+      author: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      publisher: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      image: 'https://jiewuai.com/images/guides/xhs-cover-guide/xhs-cover-sample.svg',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '小红书封面生成器生成的图片是什么尺寸？',
+          acceptedAnswer: { '@type': 'Answer', text: '生成 600×800 的 PNG 图片，3:4 竖版，正是小红书信息流里展示面积最大的比例，发笔记时设为首图即可。' },
+        },
+        {
+          '@type': 'Question',
+          name: '封面是在本地生成还是上传服务器？',
+          acceptedAnswer: { '@type': 'Answer', text: '全程在浏览器本地生成，不上传服务器，免费免注册。' },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Base
+  title="小红书封面生成教程：不用 PS，1 分钟做出点击率翻倍的 3:4 封面"
+  description="手把手教你用解悟 AI 小红书封面生成器做 3:4 竖版封面：想好主副标题、选 4 种风格与 7 种配色、调字号，6 步下载 600×800 PNG，免费免注册、本地生成。"
+  activeNav="guides"
+  canonical={canonical}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/guides/">教程</a> / 小红书封面生成教程</div>
+
+  <article class="article">
+    <h1>小红书封面生成教程：不用 PS，1 分钟做出点击率翻倍的 3:4 封面</h1>
+    <p class="meta">工具教程 · 2026-12-17 · 对应工具：<a href="/tools/xhs-cover/">小红书封面生成器</a></p>
+
+    <p>小红书笔记能不能被点开，封面占了一大半。信息流里一屏刷过十几张图，用户只会为看得清、抓眼球的那张停下来。可很多人卡在第一步：不会 PS，套模板又要注册付费。</p>
+    <p>解悟 AI 的小红书封面生成器就是为这件事做的：输入标题和副标题，选一个风格和配色，一键生成 600×800 的 3:4 竖版封面——正是小红书信息流里展示面积最大的比例。免费免注册，全程在浏览器本地生成，不上传服务器。</p>
+    <figure>
+      <img src="/images/guides/xhs-cover-guide/xhs-cover-sample.svg" alt="四种风格与配色组合的封面示意" width="720" height="480" loading="lazy" />
+      <figcaption>同一套文案，换个风格和配色就是完全不同的封面。</figcaption>
+    </figure>
+
+    <h2>开始之前，先想好三句话</h2>
+    <ol>
+      <li><b>主标题</b>：封面上最大的那行字，控制在 10 个字以内，比如“3天瘦5斤”“新手必备清单”。字越少、越大，越容易在信息流里被看清。</li>
+      <li><b>副标题</b>：补充说明，交代好处或人群，比如“亲测有效的方法”“小白也能照着做”。</li>
+      <li><b>底部标签</b>（选填）：一个小标签，比如“减脂干货”“避坑指南”，帮用户一眼归类你的内容。</li>
+    </ol>
+
+    <h2>操作步骤</h2>
+    <figure>
+      <img src="/images/guides/xhs-cover-guide/xhs-cover-flow.svg" alt="小红书封面生成流程" loading="lazy" />
+    </figure>
+
+    <h3>第 1 步：打开小红书封面生成器</h3>
+    <p>打开解悟 AI 首页，进工具箱点“小红书封面生成器”，或直接访问 <a href="/tools/xhs-cover/">jiewuai.com/tools/xhs-cover/</a>。左边填内容、选样式，右边实时预览，不用注册登录。</p>
+
+    <h3>第 2 步：填主标题、副标题和底部标签</h3>
+    <p>依次填入准备好的三句话。输入后右侧预览立刻更新，所见即所得。主标题尽量短——如果一行放不下，先删字，而不是急着缩小字号。</p>
+
+    <h3>第 3 步：选封面风格</h3>
+    <p>一共有 4 种风格，按内容类型选：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>风格</th><th>长什么样</th><th>适合什么内容</th></tr></thead>
+        <tbody>
+          <tr><td>大字报风格</td><td>标题巨大、占满画面</td><td>干货、教程、观点类，靠一句话抓眼球</td></tr>
+          <tr><td>清单列表风格</td><td>标题加条目列表</td><td>清单、合集、步骤类，先让人看到“有料”</td></tr>
+          <tr><td>极简线条风格</td><td>留白多、线条点缀</td><td>穿搭、家居、生活方式，走高级感路线</td></tr>
+          <tr><td>海报拼贴风格</td><td>色块拼贴、活泼热闹</td><td>好物分享、探店、日常记录</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>拿不准就挨个点一遍看预览，切换是即时的，不用重新填内容。</p>
+
+    <h3>第 4 步：选配色方案</h3>
+    <p>7 种配色：樱花粉、天空蓝、薄荷绿、暖橙、薰衣草紫、复古红、暗夜黑。选色有个简单原则：和内容气质对齐。美妆护肤用樱花粉、薰衣草紫；清爽干货用天空蓝、薄荷绿；美食好物用暖橙；想显得高级、和满屏粉色拉开差距，试试暗夜黑配大字。</p>
+    <p>还有一个小技巧：固定用同一组“风格 + 配色”发你的系列笔记，用户刷到封面就知道是你，账号辨识度就是这么攒出来的。</p>
+
+    <h3>第 5 步：调标题字号</h3>
+    <p>标题字号默认 56px，可以拖动滑杆调整。判断标准很简单：把预览缩小到手机信息流里一格的大小，主标题还能一眼读出来，就对了。标题短就放大，标题长就略缩小，但宁可删字也不要把字缩到看不清。</p>
+
+    <h3>第 6 步：下载封面</h3>
+    <p>点“下载封面”，得到一张 600×800 的 PNG 图片（文件名 xhs-cover.png）。发笔记时把它设为首图即可。想多备几个版本做对比，就换个配色或风格再下载一张，几秒钟的事。</p>
+
+    <h2>封面做对了，点击率才有得谈</h2>
+    <ol>
+      <li><b>一图一主题</b>：封面只讲一件事，主标题就是这篇笔记的承诺，正文要兑现它，标题党只会换来秒退。</li>
+      <li><b>数字和结果前置</b>：“3天”“5个”“省一半”这类具体信息比形容词更抓眼。</li>
+      <li><b>别把正文搬上封面</b>：封面负责让人点进来，细节留给正文和后面的图。</li>
+      <li><b>发布前缩略检查</b>：把封面缩到拇指大小看一眼，标题读不出来就返工。</li>
+    </ol>
+
+    <h2>常见问题</h2>
+    <p><b>问：生成的图片是什么尺寸？</b></p>
+    <p>600×800 的 PNG，3:4 竖版，正是小红书信息流里展示面积最大的比例，发笔记时设为首图即可。</p>
+    <p><b>问：封面是在本地生成还是上传服务器？</b></p>
+    <p>全程在浏览器本地生成，不上传服务器，免费免注册。</p>
+
+    <p>现在就打开<a href="/tools/xhs-cover/">小红书封面生成器</a>，给你的下一条笔记做一张像样的封面。做完封面想往私信里引流，可以再看上一篇<a href="/guides/wechat-image-guide/">《引流图生成器完全教程》</a>。</p>
+  </article>
+</Base>
+
+<style>
+  .article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 24px;
+  }
+  .article h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 12px 0 10px;
+  }
+  .article .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  .article h2 {
+    font-size: 21px;
+    margin: 36px 0 14px;
+  }
+  .article h3 {
+    font-size: 17px;
+    margin: 28px 0 10px;
+  }
+  .article p,
+  .article li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .article p {
+    margin: 0 0 14px;
+  }
+  .article b {
+    color: var(--fg);
+  }
+  .article ol {
+    padding-left: 22px;
+    margin: 0 0 14px;
+  }
+  .article figure {
+    margin: 20px 0;
+    text-align: center;
+  }
+  .article figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .article figure img.dm-shot {
+    max-width: 360px;
+  }
+  .article figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+  .article .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+  .article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .article th,
+  .article td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    line-height: 1.7;
+  }
+  .article th {
+    background: var(--card);
+    color: var(--fg);
+  }
+  .article td {
+    color: var(--muted);
+  }
+  .article hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 32px 0 18px;
+  }
+  .article .next-note {
+    font-size: 14px;
+  }
+</style>
