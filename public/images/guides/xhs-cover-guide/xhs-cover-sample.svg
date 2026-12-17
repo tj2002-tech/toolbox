@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="720" height="480" fill="#fdf6f8"/>
+  <g>
+    <rect x="60" y="40" width="180" height="240" rx="14" fill="#f9c5d5"/>
+    <rect x="60" y="40" width="180" height="240" rx="14" fill="none" stroke="#e88ca8" stroke-width="2"/>
+    <text x="150" y="120" font-size="30" font-weight="bold" fill="#7a2440" text-anchor="middle">3天瘦5斤</text>
+    <text x="150" y="160" font-size="16" fill="#a04a63" text-anchor="middle">亲测有效的方法</text>
+    <rect x="100" y="220" width="100" height="26" rx="13" fill="#ffffff" opacity="0.85"/>
+    <text x="150" y="238" font-size="13" fill="#a04a63" text-anchor="middle">减脂干货</text>
+    <text x="150" y="312" font-size="15" fill="#666" text-anchor="middle">大字报 + 樱花粉</text>
+  </g>
+  <g>
+    <rect x="270" y="40" width="180" height="240" rx="14" fill="#cfe8f7"/>
+    <rect x="270" y="40" width="180" height="240" rx="14" fill="none" stroke="#7fb8dd" stroke-width="2"/>
+    <text x="300" y="95" font-size="22" font-weight="bold" fill="#1d4e6b">新手必备清单</text>
+    <text x="300" y="135" font-size="15" fill="#33637f">✓ 基础工具</text>
+    <text x="300" y="165" font-size="15" fill="#33637f">✓ 避坑指南</text>
+    <text x="300" y="195" font-size="15" fill="#33637f">✓ 省钱技巧</text>
+    <text x="360" y="312" font-size="15" fill="#666" text-anchor="middle">清单列表 + 天空蓝</text>
+  </g>
+  <g>
+    <rect x="480" y="40" width="180" height="240" rx="14" fill="#22252b"/>
+    <rect x="480" y="40" width="180" height="240" rx="14" fill="none" stroke="#555b66" stroke-width="2"/>
+    <line x1="510" y1="90" x2="570" y2="90" stroke="#f2c14e" stroke-width="4"/>
+    <text x="510" y="140" font-size="26" font-weight="bold" fill="#ffffff">高级感</text>
+    <text x="510" y="175" font-size="26" font-weight="bold" fill="#ffffff">穿搭公式</text>
+    <text x="510" y="215" font-size="14" fill="#b9bec9">less is more</text>
+    <text x="570" y="312" font-size="15" fill="#666" text-anchor="middle">极简线条 + 暗夜黑</text>
+  </g>
+  <text x="360" y="400" font-size="17" fill="#444" text-anchor="middle">同一套文案，换风格和配色就是完全不同的封面</text>
+  <text x="360" y="432" font-size="14" fill="#999" text-anchor="middle">示意图：实际效果以工具实时预览为准</text>
+</svg>
