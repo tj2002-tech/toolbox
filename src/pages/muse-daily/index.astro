@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import days from '../../data/muse-daily.json';
+---
+<Base title="Muse 每日精选" description="每天 3 个 Meta Muse 真实使用案例精选：真实的人把跑腿事交给 Muse 办，附原帖链接。案例全集见 MuseWins。" activeNav="muse-daily" canonical="https://jiewuai.com/muse-daily/">
+  <div class="breadcrumb"><a href="/">首页</a> / Muse 每日精选</div>
+  <section class="hero">
+    <h1>✨ Muse 每日精选</h1>
+    <p>每天从 <a href="https://musewins.dev" rel="noopener">MuseWins</a> 的真实案例库里挑 3 个：真实的人把退款、邮件、航班、理赔这些跑腿事交给 Meta Muse 办。每条都附原帖链接，可自行核实。</p>
+  </section>
+  <div class="grid">
+    {days.map((d) => (
+      <div class="card">
+        <a href={`/muse-daily/${d.date}/`}><img src={d.images[0].src} alt={d.images[0].alt} loading="lazy" style="width:100%;border-radius:12px;aspect-ratio:3/4;object-fit:cover;" /></a>
+        <h3><a href={`/muse-daily/${d.date}/`}>{d.title}</a></h3>
+        <p>{d.body[0].slice(0, 90)}…</p>
+        <p style="color: var(--muted); font-size: 14px;">{d.date} · 3 个真实案例</p>
+      </div>
+    ))}
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'CollectionPage',
+    name: 'Muse 每日精选', url: 'https://jiewuai.com/muse-daily/', inLanguage: 'zh-CN',
+    description: '每天 3 个 Meta Muse 真实使用案例精选，附原帖链接。',
+  })} />
+</Base>
