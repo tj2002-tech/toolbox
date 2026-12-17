@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import days from '../../data/muse-daily.json';
+export function getStaticPaths() {
+  return days.map((d) => ({ params: { date: d.date }, props: { d } }));
+}
+const { d } = Astro.props;
+const idx = days.findIndex((x) => x.date === d.date);
+const newer = idx > 0 ? days[idx - 1] : null;
+const older = idx < days.length - 1 ? days[idx + 1] : null;
+const desc = d.body[0].slice(0, 120);
+const body = d.body.map((p) => p.replace('评论区聊聊。', '更多真实案例见 MuseWins。'));
+---
+<Base title={`${d.title} · Muse 每日精选 ${d.date}`} description={desc} activeNav="muse-daily" canonical={`https://jiewuai.com/muse-daily/${d.date}/`} ogImage={`https://jiewuai.com${d.images[0].src}`} ogType="article">
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/muse-daily/">Muse 每日精选</a> / {d.date}</div>
+  <article class="daily-article">
+    <h1>{d.title}</h1>
+    <p class="meta">{d.date} · 3 个 Meta Muse 真实案例 · 案例全集见 <a href="https://musewins.dev" rel="noopener">MuseWins</a></p>
+    <a href={d.images[0].src}><img src={d.images[0].src} alt={d.images[0].alt} width="1080" height="1440" /></a>
+    {body.map((p) => <p>{p}</p>)}
+    <div class="cards">
+      {d.images.slice(1).map((im) => <a href={im.src}><img src={im.src} alt={im.alt} loading="lazy" width="1080" height="1440" /></a>)}
+    </div>
+    <h2>案例来源</h2>
+    <p>以下案例均来自公开原文，经 MuseWins 收录核实；摘要为转述，详情以原文为准。</p>
+    <ul>
+      {d.cases.map((c, i) => (
+        <li>{d.images[i + 1] ? d.images[i + 1].alt : c.slug} — <a href={c.original} rel="noopener nofollow" target="_blank">原文 ↗</a> · <a href={c.musewins} rel="noopener">MuseWins 案例页</a></li>
+      ))}
+    </ul>
+    <nav class="prev-next">
+      <span>{older && <a href={`/muse-daily/${older.date}/`}>← {older.date} {older.title}</a>}</span>
+      <span>{newer && <a href={`/muse-daily/${newer.date}/`}>{newer.date} {newer.title} →</a>}</span>
+    </nav>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'Article',
+    headline: d.title, datePublished: d.date, inLanguage: 'zh-CN',
+    url: `https://jiewuai.com/muse-daily/${d.date}/`,
+    image: `https://jiewuai.com${d.images[0].src}`,
+    description: desc,
+    publisher: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+  })} />
+  <style>
+    .daily-article { max-width: 760px; margin: 0 auto; line-height: 1.8; }
+    .daily-article h1 { margin: 16px 0 8px; line-height: 1.35; }
+    .daily-article .meta { color: var(--muted); margin-bottom: 16px; }
+    .daily-article p { margin: 14px 0; }
+    .daily-article h2 { margin: 28px 0 10px; }
+    .daily-article ul { padding-left: 22px; margin: 10px 0 20px; }
+    .daily-article li { margin: 6px 0; }
+    .daily-article img { width: 100%; height: auto; border-radius: 16px; display: block; }
+    .daily-article .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+    .daily-article .cards img { border-radius: 12px; }
+    .daily-article .prev-next { display: flex; justify-content: space-between; gap: 16px; margin: 28px 0; flex-wrap: wrap; }
+    @media (max-width: 640px) {
+      .daily-article .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</Base>
