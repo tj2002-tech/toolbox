@@ -18,8 +18,13 @@ def section(md, name):
     m = re.search(rf"^## {name}\s*\n(.*?)(?=^## |\Z)", md, re.M | re.S)
     return m.group(1).strip() if m else ""
 
+def pack_dir(d):
+    # Edition pack (<date>-edNN-xiaohongshu) supersedes the same-day rotation pack
+    eds = sorted(PACKS.glob(f"{d}-ed*-xiaohongshu"))
+    return eds[-1] if eds else PACKS / f"{d}-xiaohongshu"
+
 def parse_pack(d):
-    pack = PACKS / f"{d}-xiaohongshu"
+    pack = pack_dir(d)
     md = (pack / "copy_xiaohongshu.md").read_text(encoding="utf-8")
     title = section(md, "标题").splitlines()[0].strip()
     body = [p.strip() for p in section(md, "正文").split("\n\n") if p.strip()]
@@ -38,8 +43,8 @@ def main():
     last = None
     if "--last" in sys.argv:
         last = int(sys.argv[sys.argv.index("--last") + 1])
-    dates = sorted(p.name[:10] for p in PACKS.glob("*-xiaohongshu")
-                   if (p / "copy_xiaohongshu.md").exists() and (p / "cover.jpg").exists())
+    dates = sorted({p.name[:10] for p in PACKS.glob("*-xiaohongshu")
+                    if (p / "copy_xiaohongshu.md").exists() and (p / "cover.jpg").exists()})
     if last: dates = dates[-last:]
     pub = {e["id"]: e["url"] for e in json.loads(PUBLISHED.read_text())["published"]}
     entries, missing = [], []
@@ -55,7 +60,7 @@ def main():
         dest = IMG / d; dest.mkdir(parents=True, exist_ok=True)
         images = []
         for name in ["cover", "card1", "card2", "card3"]:
-            src = PACKS / f"{d}-xiaohongshu/{name}.jpg"
+            src = pack_dir(d) / f"{name}.jpg"
             if src.exists():
                 # 2026-12-16 cover/card2 were regenerated with NZD wording; keep them
                 if not (d == "2026-12-16" and name in ("cover", "card2") and (dest / f"{name}.jpg").exists()):
