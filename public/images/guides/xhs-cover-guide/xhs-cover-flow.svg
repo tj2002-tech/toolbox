@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="200" fill="#ffffff"/>
+  <g font-size="17" fill="#333">
+    <rect x="20" y="55" width="150" height="80" rx="12" fill="#fdf0f4" stroke="#e88ca8" stroke-width="2"/>
+    <text x="95" y="90" text-anchor="middle" font-weight="bold">1. 写标题</text>
+    <text x="95" y="116" text-anchor="middle" font-size="13" fill="#888">主标题+副标题</text>
+    <rect x="205" y="55" width="150" height="80" rx="12" fill="#eef6fc" stroke="#7fb8dd" stroke-width="2"/>
+    <text x="280" y="90" text-anchor="middle" font-weight="bold">2. 选风格</text>
+    <text x="280" y="116" text-anchor="middle" font-size="13" fill="#888">4 种模板</text>
+    <rect x="390" y="55" width="150" height="80" rx="12" fill="#eefaf2" stroke="#7fc79b" stroke-width="2"/>
+    <text x="465" y="90" text-anchor="middle" font-weight="bold">3. 选配色</text>
+    <text x="465" y="116" text-anchor="middle" font-size="13" fill="#888">7 种方案</text>
+    <rect x="575" y="55" width="150" height="80" rx="12" fill="#fff7ec" stroke="#eda85c" stroke-width="2"/>
+    <text x="650" y="90" text-anchor="middle" font-weight="bold">4. 调字号</text>
+    <text x="650" y="116" text-anchor="middle" font-size="13" fill="#888">看实时预览</text>
+    <rect x="760" y="55" width="140" height="80" rx="12" fill="#f3effc" stroke="#a58fd6" stroke-width="2"/>
+    <text x="830" y="90" text-anchor="middle" font-weight="bold">5. 下载</text>
+    <text x="830" y="116" text-anchor="middle" font-size="13" fill="#888">600×800 PNG</text>
+  </g>
+  <g stroke="#bbb" stroke-width="2" fill="#bbb">
+    <line x1="172" y1="95" x2="200" y2="95"/><polygon points="200,95 192,90 192,100"/>
+    <line x1="357" y1="95" x2="385" y2="95"/><polygon points="385,95 377,90 377,100"/>
+    <line x1="542" y1="95" x2="570" y2="95"/><polygon points="570,95 562,90 562,100"/>
+    <line x1="727" y1="95" x2="755" y2="95"/><polygon points="755,95 747,90 747,100"/>
+  </g>
+  <text x="460" y="175" font-size="14" fill="#999" text-anchor="middle">全程本地生成，不上传服务器，免费免注册</text>
+</svg>
