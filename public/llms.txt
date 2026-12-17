@@ -20,6 +20,11 @@
 - [引流图生成器完全教程](https://jiewuai.com/guides/wechat-image-guide/)：3 分钟做出一张防屏蔽的微信引流图，8 步操作指南。
 - [小红书封面生成教程](https://jiewuai.com/guides/xhs-cover-guide/)：不用 PS，1 分钟做出 3:4 封面，4 种风格 7 种配色，6 步操作指南。
 
+
+## Muse 每日精选
+
+- [Muse 每日精选](https://jiewuai.com/muse-daily/)：每天 3 个 Meta Muse 真实使用案例精选，附原帖链接。
+
 ## 其他
 
 - [关于](https://jiewuai.com/about/)
