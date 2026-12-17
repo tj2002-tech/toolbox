@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 
-const { title, description, activeNav, canonical } = Astro.props;
+const { title, description, activeNav, canonical, ogImage, ogType } = Astro.props;
 const pageTitle = title ? `${title} · jiewuai` : 'jiewuai · 免费在线图片工具';
 const pageDesc = description || '免费在线图片工具：引流图生成器、图片加噪点、二维码美化、小红书封面生成等，纯前端本地处理，免注册。';
 const year = new Date().getFullYear();
@@ -18,7 +18,8 @@ const year = new Date().getFullYear();
   <meta name="description" content={pageDesc} />
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={pageDesc} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogType || 'website'} />
+  {ogImage && <meta property="og:image" content={ogImage} />}
   <meta property="og:site_name" content="jiewuai" />
   {activeNav === 'home' && (
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -50,6 +51,7 @@ const year = new Date().getFullYear();
         <a href="/tools/" class={`nav-link ${activeNav === 'tools' ? 'active' : ''}`}>工具箱</a>
         <a href="/resources/" class={`nav-link ${activeNav === 'resources' ? 'active' : ''}`}>资源库</a>
         <a href="/guides/" class={`nav-link ${activeNav === 'guides' ? 'active' : ''}`}>教程</a>
+        <a href="/muse-daily/" class={`nav-link ${activeNav === 'muse-daily' ? 'active' : ''}`}>Muse 每日精选</a>
         <a href="/about/" class={`nav-link ${activeNav === 'about' ? 'active' : ''}`}>关于</a>
       </nav>
     </div>
