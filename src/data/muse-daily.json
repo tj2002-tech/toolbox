@@ -1,12 +1,12 @@
 [
   {
     "date": "2026-12-17",
-    "title": "一天做了五个小程式",
+    "title": "说好不退款，最后退了252美元",
     "body": [
-      "今天用 Muse 做了五个小程式，打造自己的 AI 工具箱：全球比价、Fit OS、台股研究、Travel OS，还有一个 Muse 知识库。五个工具，一天组起来。",
+      "她一直跟 Southwest 扯退款，对方先说：抱歉，不退款。她的 Muse 不接受——写申诉、把案件号理清楚，邮件全是它发的。最后 Southwest 退了 252.35 美元，还加了 452 积分。她说：我什么都没做。",
       "今天另外两个真实案例也很有意思：",
-      "🎁 以前领股东会纪念品，要自己一档一档查电子投票怎么领、哪天去、要不要带身份证正本。贴上股东会通知，Muse 查好领取方式、建行事历并整理成表，同地点多档合并一天去。",
-      "💼 他整个 HighLevel 都通过 Muse 在浏览器里操作：今天重建了获客漏斗，修好吞掉报价页的表单，还搭好了跟进邮件链。",
+      "💌 加入 Muse 才 4 小时，就取消了 2 个订阅、每月省 29,900 韩元，还从卡单里找出隐藏订阅 18,100 韩元/月，整理了 68,809 封邮件，排查了 2020 年前注册的 66 个站点。",
+      "✈️ 机票盯价交给 Muse：每天同法查候选行程，价格不变就安静，只在刷新历史最低时才提醒。今天提醒响了，2 个行程降到 1,993.76 美元，比上次查低了 250 美元。",
       "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
     ],
     "tags": [
@@ -19,39 +19,39 @@
     "images": [
       {
         "src": "/images/muse-daily/2026-12-17/cover.jpg",
-        "alt": "一天做了五个小程式"
+        "alt": "说好不退款，最后退了252美元"
       },
       {
         "src": "/images/muse-daily/2026-12-17/card1.jpg",
-        "alt": "一天做了五个小程式"
+        "alt": "说好不退款，最后退了252美元"
       },
       {
         "src": "/images/muse-daily/2026-12-17/card2.jpg",
-        "alt": "股东会纪念品一次排好领取"
+        "alt": "加入4小时，整理68,809封邮件"
       },
       {
         "src": "/images/muse-daily/2026-12-17/card3.jpg",
-        "alt": "整个获客系统交给 Muse 操作"
+        "alt": "机票盯价，刷新低才出声"
       }
     ],
     "cases": [
       {
-        "slug": "greendaytw-five-mini-apps-toolbox",
-        "note": "第 56 期，轮换",
-        "original": "https://www.threads.com/@greendaytw/post/Dg4-HS-GFnV",
-        "musewins": "https://musewins.dev/cases/greendaytw-five-mini-apps-toolbox/"
+        "slug": "gypzzee-southwest-refund-pushback",
+        "note": "第 57 期，封面",
+        "original": "https://www.threads.com/@gypzzee/post/Dg8W3gujmNP",
+        "musewins": "https://musewins.dev/cases/gypzzee-southwest-refund-pushback/"
       },
       {
-        "slug": "shao-shareholder-souvenir-calendar",
-        "note": "第 56 期，轮换",
-        "original": "https://www.threads.com/@shaoooooooooopi/post/Dg6Cm2cCV2L",
-        "musewins": "https://musewins.dev/cases/shao-shareholder-souvenir-calendar/"
+        "slug": "soljjik-pick-subscriptions-email-cleanup",
+        "note": "第 57 期",
+        "original": "https://www.instagram.com/p/Dg7vgKkDsGE/",
+        "musewins": "https://musewins.dev/cases/soljjik-pick-subscriptions-email-cleanup/"
       },
       {
-        "slug": "adambj-highlevel-funnel-rebuild",
-        "note": "第 56 期，轮换",
-        "original": "https://www.facebook.com/groups/openclawbeginners/permalink/1449979430634095/",
-        "musewins": "https://musewins.dev/cases/adambj-highlevel-funnel-rebuild/"
+        "slug": "matthewdechang-flight-price-watch-record-low",
+        "note": "第 57 期",
+        "original": "https://www.threads.com/@matthewdechang/post/Dg6e2-yDu16",
+        "musewins": "https://musewins.dev/cases/matthewdechang-flight-price-watch-record-low/"
       }
     ]
   },
