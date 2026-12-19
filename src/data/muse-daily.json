@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "妈妈只记得降到3.7万",
+    "body": [
+      "受妈妈之托，他用 Muse 找吸尘器。妈妈只记得电视购物里约 7 万降到 3.7 万，品牌也只记得含糊的一截。Muse 锁定了型号，还看出那个电视价里含 32,000 日元以旧换新抵扣——便宜里藏着条件，先查清再下手。",
+      "今天另外两个真实案例也很有意思：",
+      "🐱 礼拜天让 Muse 做了两个作品：猫咪追踪 App（喂食、换水、清猫砂、体重趋势），还有家庭行事历机器人，写入日历、每天早上 8 点推播。一个周日，两个作品。",
+      "🍳 她本来以为大家介绍 Muse 都是接了推广，结果超级方便：把冰箱食材和过敏检查表告诉它，它每天想大人餐和离乳食菜单、管库存提醒补货，想用微波炉做立刻调整。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-19/cover.jpg",
+        "alt": "妈妈只记得降到3.7万"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-19/card1.jpg",
+        "alt": "妈妈只记得降到3.7万"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-19/card2.jpg",
+        "alt": "周日做出猫咪追踪App"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-19/card3.jpg",
+        "alt": "冰箱加过敏表，每日菜单自己来"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "tomo-mom-tv-vacuum-price-trick",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@tomo_shukyaku/post/Dg7MLFeEqFe",
+        "musewins": "https://musewins.dev/cases/tomo-mom-tv-vacuum-price-trick/"
+      },
+      {
+        "slug": "rappu-cat-tracker-line-calendar-bot",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@rap210334/post/Dg87O2Lk7zB",
+        "musewins": "https://musewins.dev/cases/rappu-cat-tracker-line-calendar-bot/"
+      },
+      {
+        "slug": "momo-fridge-allergy-meal-plans",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@mo.mo6519/post/Dg835_NkqMV",
+        "musewins": "https://musewins.dev/cases/momo-fridge-allergy-meal-plans/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "几年收藏，变成287项地图",
     "body": [
