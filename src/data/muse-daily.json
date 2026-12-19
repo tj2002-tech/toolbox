@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "几年收藏，变成287项地图",
+    "body": [
+      "用 Muse 快一周了，她分享了实际拿它做什么：把这几年收藏的亚洲旅游贴文丢给它，整理成 287 项的「旅集」，还做成互动地图，点日本哪个县就看那边收藏了什么。过年要去关东，它每天早上巡东京新景点、查迪士尼票什么时候开卖、连餐厅退订空位都盯着。最有感的是它记得住：家里两大一小、不喜欢赶行程，排东西时自己会避开不适合的。",
+      "今天另外两个真实案例也很有意思：",
+      "📞 接到陌生电话，他先丢给 Muse 查。它查到那支号码有多笔回报：套近乎、推销、一接就挂，疑似诈骗。结论直接给：不要接、封锁。这种小事交给 AI，比自己搜快很多。",
+      "🌙 她下夜班最讨厌记账，现在它自己记：一付款，通知自动入账分类，月底统计自己算好；转账、缴信用卡也不会被误算成支出。夜班的她只要负责花钱跟睡觉。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-18/cover.jpg",
+        "alt": "几年收藏，变成287项地图"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-18/card1.jpg",
+        "alt": "几年收藏，变成287项地图"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-18/card2.jpg",
+        "alt": "陌生号码，先查再决定接不接"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-18/card3.jpg",
+        "alt": "夜班族零记账，付款自己入账"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "silvia-saved-travel-posts-map",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@silvia03215/post/Dg7ChG9E8au",
+        "musewins": "https://musewins.dev/cases/silvia-saved-travel-posts-map/"
+      },
+      {
+        "slug": "maleforces-unknown-number-scam-check",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@maleforces/post/Dg8vEUSEx_5",
+        "musewins": "https://musewins.dev/cases/maleforces-unknown-number-scam-check/"
+      },
+      {
+        "slug": "luna-owl-auto-bookkeeping-night-shift",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@luna.and.owl/post/Dg80lSvDK-y",
+        "musewins": "https://musewins.dev/cases/luna-owl-auto-bookkeeping-night-shift/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "title": "说好不退款，最后退了252美元",
     "body": [
