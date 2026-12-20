@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "头条价便宜，结账却更贵",
+    "body": [
+      "以前订机票，他会逐个网站比价，现在不用了。某订票网站头条价看着便宜，结账却贵过航空公司官网，还不包行李。Muse 比的是真实总价、核对行李条款——差点中伏，被它拦下。",
+      "今天另外两个真实案例也很有意思：",
+      "📞 销售现场每天积十几通录音，他亲自教 Muse 方言和现场术语。纠正几次后，它能一次准确整理 17 通销售录音，不用逐通重听。",
+      "🍞 她闲聊说完全想不出生活中好用有趣的 App 点子，Muse 说：你几次让我算烘焙百分比，要不要做成 App？从闲聊开始，不到 30 分钟做好。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-20/cover.jpg",
+        "alt": "头条价便宜，结账却更贵"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-20/card1.jpg",
+        "alt": "头条价便宜，结账却更贵"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-20/card2.jpg",
+        "alt": "教它方言，一次转写17通"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-20/card3.jpg",
+        "alt": "它记得烘焙百分比，建议做成App"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "justinyau-flight-fare-checkout-trap",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@justinyauhl/post/Dg7aDfOnzsf",
+        "musewins": "https://musewins.dev/cases/justinyau-flight-fare-checkout-trap/"
+      },
+      {
+        "slug": "siggypark-sales-call-transcription-dialect",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@siggypark2026/post/Dg8QsHrEl4w",
+        "musewins": "https://musewins.dev/cases/siggypark-sales-call-transcription-dialect/"
+      },
+      {
+        "slug": "momochi-bakers-percentage-app",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@may_momochi/post/Dg7U9JfkTSm",
+        "musewins": "https://musewins.dev/cases/momochi-bakers-percentage-app/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "妈妈只记得降到3.7万",
     "body": [
