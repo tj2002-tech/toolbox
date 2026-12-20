@@ -4,6 +4,7 @@ import '../styles/global.css';
 const { title, description, activeNav, canonical, ogImage, ogType } = Astro.props;
 const pageTitle = title ? `${title} · jiewuai` : 'jiewuai · 免费在线图片工具';
 const pageDesc = description || '免费在线图片工具：引流图生成器、图片加噪点、二维码美化、小红书封面生成等，纯前端本地处理，免注册。';
+const pageOgImage = ogImage || 'https://jiewuai.com/og-image.png';
 const year = new Date().getFullYear();
 ---
 
@@ -19,8 +20,15 @@ const year = new Date().getFullYear();
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={pageDesc} />
   <meta property="og:type" content={ogType || 'website'} />
-  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta property="og:image" content={pageOgImage} />
+  {!ogImage && <meta property="og:image:width" content="1200" />}
+  {!ogImage && <meta property="og:image:height" content="630" />}
+  <meta property="og:image:alt" content={pageTitle} />
   <meta property="og:site_name" content="jiewuai" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={pageDesc} />
+  <meta name="twitter:image" content={pageOgImage} />
   {activeNav === 'home' && (
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
