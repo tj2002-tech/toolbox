@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "发一张截图，它就替我投简历",
+    "body": [
+      "他说，这是他做过最好的事：把求职邮件交给 Muse 自动化。它分析简历有没有被看过、有没有被回复，只要发一张招聘广告截图，它就转发简历，还分析经验和岗位要求匹不匹配。",
+      "今天另外两个真实案例也很有意思：",
+      "🧹 别人贴邀请码，他贴成果。Muse 清掉几千份重复照片和影片，找出蓝屏是内存不兼容，还设好自动备份；现在每天两次巡查，没新的不吵。",
+      "🎧 免费版只查价、不下单：约 9 分钟读到三家店的 AirPods Pro 3 价格，最低 NT$6,599、最高 NT$6,811，比完回报，什么都没订。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-21/cover.jpg",
+        "alt": "发一张截图，它就替我投简历"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-21/card1.jpg",
+        "alt": "发一张截图，它就替我投简历"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-21/card2.jpg",
+        "alt": "几千份重复文件，蓝屏也确诊了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-21/card3.jpg",
+        "alt": "9分钟比三家店，什么都没订"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "nielamoriim-job-application-email-automation",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@niel.amoriim/post/Dg8Hk1zFHmh",
+        "musewins": "https://musewins.dev/cases/nielamoriim-job-application-email-automation/"
+      },
+      {
+        "slug": "cck191344-drive-cleanup-bluescreen",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@cck191344/post/Dg67oH-jus2",
+        "musewins": "https://musewins.dev/cases/cck191344-drive-cleanup-bluescreen/"
+      },
+      {
+        "slug": "lvupbar-airpods-price-check-taiwan",
+        "note": "第 57 期，轮换",
+        "original": "https://lvupbar.com/blog/meta-muse-taiwan-before-signup",
+        "musewins": "https://musewins.dev/cases/lvupbar-airpods-price-check-taiwan/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "头条价便宜，结账却更贵",
     "body": [
