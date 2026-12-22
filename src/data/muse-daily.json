@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "日期记错了，它11:40去排队",
+    "body": [
+      "13 号那天要 Muse 帮他抢蔡依林的票，它先提醒：日期错了，14 号 12:00 才开抢。它问清想参加的场次、日期和票价，11:40 就提前进入购票系统登录卡位，还问没买到要不要抢其他场次。最后虽然没抢到，他说它的细心程度还蛮贴心的。",
+      "今天另外两个真实案例也很有意思：",
+      "🏨 不用接口，直接盯酒店官网：每 30 分钟查一次有没有空房，只通知、不下单、不付款。盯了大约 3 天，空房通知来了，去官网确认真有 1 间。",
+      "🎬 用了约 3 周，他平日的 3 小时雨声视频自动制作、预约次日早上 7 点发布，每天 17 点自动发照片。他说自己只是用手机读进度报告，偶尔点一下登录批准；出差时醒来，视频也已经预约好了。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-22/cover.jpg",
+        "alt": "日期记错了，它11:40去排队"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-22/card1.jpg",
+        "alt": "日期记错了，它11:40去排队"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-22/card2.jpg",
+        "alt": "盯了3天，酒店真空出一间"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-22/card3.jpg",
+        "alt": "醒来时，视频已经预约好了"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "appleapplekimo-jolin-ticket-queue",
+        "note": "第 57 期，轮换",
+        "original": "https://www.threads.com/@appleapplekimo/post/Dg87PN2Ehgh",
+        "musewins": "https://musewins.dev/cases/appleapplekimo-jolin-ticket-queue/"
+      },
+      {
+        "slug": "landmarkjp-hotel-vacancy-watch",
+        "note": "第 57 期，轮换",
+        "original": "https://www.instagram.com/p/Dg7lFWfmOxE/",
+        "musewins": "https://musewins.dev/cases/landmarkjp-hotel-vacancy-watch/"
+      },
+      {
+        "slug": "jidouka-tousan-youtube-instagram-automation",
+        "note": "第 57 期，轮换",
+        "original": "https://note.com/jidouka_tousan/n/n4102115d1ff7",
+        "musewins": "https://musewins.dev/cases/jidouka-tousan-youtube-instagram-automation/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "发一张截图，它就替我投简历",
     "body": [
