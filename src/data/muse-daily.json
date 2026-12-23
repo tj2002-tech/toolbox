@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "三笔订单，省了约 NT$808",
+    "body": [
+      "这两三天他让 Muse 帮他购物：想买的东西丢给它，它查各通路价格、比运费、找折扣码，提醒哪里最划算，确认后直接帮他下单。降噪耳机用官网折扣码入手、保养品赶上活动价、凤梨冬瓜茶两箱当天最低价免运到家——三笔跟其他通路最便宜的价格比，总共省了约 NT$808。他说以前比价要自己开一堆分页，现在交给 AI 助理，省钱又省时间，真的回不去了。",
+      "今天另外两个真实案例也很有意思：",
+      "✈️ 给出日期、地点、街区偏好和预算上限，不到 15 分钟，Muse 返回完整旅行计划：机票价格与链接、里程替代方案，还有 3 个住宿选项跨平台比价。他说这事自己要花一整个下午。",
+      "🏍️ 他把摩托车记录做成了 App：加油、换机油、电池、车检、维持费全部一处管理，收据照片还能自动输入。今天还按它教的步骤，自己换了摩托车的电池。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-23/cover.jpg",
+        "alt": "三笔订单，省了约 NT$808"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-23/card1.jpg",
+        "alt": "三笔订单，省了约 NT$808"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-23/card2.jpg",
+        "alt": "15 分钟做出一下午的计划"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-23/card3.jpg",
+        "alt": "摩托车记录变成一个 App"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "yu5chun888-shopping-saved-808",
+        "note": "第 55 期，轮换",
+        "original": "https://www.threads.com/@yu5chun888/post/Dg1VkCkGHd2",
+        "musewins": "https://musewins.dev/cases/yu5chun888-shopping-saved-808/"
+      },
+      {
+        "slug": "thierry-trip-plan-15-minutes",
+        "note": "第 56 期，轮换",
+        "original": "https://www.threads.com/@thierryrenematos/post/Dg5XWUDJbou",
+        "musewins": "https://musewins.dev/cases/thierry-trip-plan-15-minutes/"
+      },
+      {
+        "slug": "gongon-motorcycle-maintenance-app",
+        "note": "第 56 期，轮换",
+        "original": "https://www.threads.com/@gongon0728/post/Dg4NoyTu2T2",
+        "musewins": "https://musewins.dev/cases/gongon-motorcycle-maintenance-app/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "日期记错了，它11:40去排队",
     "body": [
