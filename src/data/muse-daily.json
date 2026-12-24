@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "比完四台显示器，它劝我先别买",
+    "body": [
+      "我今天差点买了一台显示器，叫 Muse 帮我比价。它比了四台，规格价格全部列好，最后跟我说：你不常用电脑，先不用买。直接省下 1,500。别的 AI 都叫你买买买，它会叫你不要乱花钱。",
+      "今天另外两个真实案例也很有意思：",
+      "🌸 我 60 岁，最近开始用 Muse，它帮我做了一个首尔赏樱五天四夜的完整行程规划，机票、旅馆、交通、景点动线、用餐全部整理好，字还能放大，老人家看得很清楚。",
+      "📧 信箱原本 4,169 封，它先分类，重要的对账单和报告书特别挑出来不删。每删一包之前，它都先问我，我同意才删。一个晚上清到剩 1,323 封，重要的信一封都没少。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-24/cover.jpg",
+        "alt": "比完四台显示器，它劝我先别买"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-24/card1.jpg",
+        "alt": "比完四台显示器，它劝我先别买"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-24/card2.jpg",
+        "alt": "60 岁首尔赏樱，字大看得清"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-24/card3.jpg",
+        "alt": "4,169 封邮件，一晚剩 1,323"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "monitor-compare-talked-out-buying",
+        "note": "第 55 期，轮换",
+        "original": "https://www.threads.com/@202.822/post/Dg2dwHTINET",
+        "musewins": "https://musewins.dev/cases/monitor-compare-talked-out-buying/"
+      },
+      {
+        "slug": "ccitctw-seoul-cherry-blossom-plan",
+        "note": "第 56 期，轮换",
+        "original": "https://www.threads.com/@ccitc.tw/post/Dg6V_UqDra1",
+        "musewins": "https://musewins.dev/cases/ccitctw-seoul-cherry-blossom-plan/"
+      },
+      {
+        "slug": "william-xiv-gmail-4169-to-1323",
+        "note": "第 55 期，轮换",
+        "original": "https://www.threads.com/@william.xiv.tw/post/Dg2i5dwDiEF",
+        "musewins": "https://musewins.dev/cases/william-xiv-gmail-4169-to-1323/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "三笔订单，省了约 NT$808",
     "body": [
