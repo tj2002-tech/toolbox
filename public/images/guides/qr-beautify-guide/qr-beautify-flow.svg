@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="900" height="220" fill="#eff6ff"/>
+<text x="450" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">二维码美化五步</text>
+<rect x="28" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="102" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e40af">1 输入内容</text>
+<text x="102" y="142" text-anchor="middle" font-size="15" fill="#6b7280">链接或文本</text>
+<text x="190" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="204" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="278" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e40af">2 选颜色</text>
+<text x="278" y="142" text-anchor="middle" font-size="15" fill="#6b7280">五种深色</text>
+<text x="366" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="380" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="454" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e40af">3 选容错</text>
+<text x="454" y="142" text-anchor="middle" font-size="15" fill="#6b7280">默认 M</text>
+<text x="542" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="556" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="630" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e40af">4 定尺寸</text>
+<text x="630" y="142" text-anchor="middle" font-size="15" fill="#6b7280">200–800px</text>
+<text x="718" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="732" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="806" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e40af">5 下载实测</text>
+<text x="806" y="142" text-anchor="middle" font-size="15" fill="#6b7280">PNG + 手机扫</text>
+<text x="450" y="198" text-anchor="middle" font-size="14" fill="#6b7280">全程浏览器本地生成，不上传服务器</text></svg>
