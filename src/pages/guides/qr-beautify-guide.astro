@@ -1,0 +1,219 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const canonical = 'https://jiewuai.com/guides/qr-beautify-guide/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: '二维码美化教程：换个颜色、定好尺寸，1 分钟生成能扫的二维码',
+      description: '手把手教你用解悟 AI 二维码美化工具生成能扫的二维码：输入链接或文本、选 5 种深色、定容错级别与 200–800px 尺寸，6 步下载 PNG，免费免注册、本地生成不上传。',
+      datePublished: '2026-12-24',
+      dateModified: '2026-12-24',
+      inLanguage: 'zh-CN',
+      mainEntityOfPage: canonical,
+      author: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      publisher: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      image: 'https://jiewuai.com/images/guides/qr-beautify-guide/qr-beautify-sample.svg',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '二维码扫不出来怎么办？',
+          acceptedAnswer: { '@type': 'Answer', text: '先查三件事：颜色是不是太浅（换回经典黑试）、尺寸是不是太小（放大到 800px 重新生成）、白边静区是不是被裁掉了。三样都正常还扫不出，多半是内容太长格子太密，缩短链接再试。' },
+        },
+        {
+          '@type': 'Question',
+          name: '生成的二维码会过期吗？',
+          acceptedAnswer: { '@type': 'Answer', text: '不会。工具生成的是静态二维码，内容直接编码在格子里，没有中间跳转、没有有效期；只要链接本身还有效，码就一直能用。' },
+        },
+        {
+          '@type': 'Question',
+          name: '输入的内容会被上传吗？',
+          acceptedAnswer: { '@type': 'Answer', text: '不会。生成全程在浏览器本地完成，关掉页面内容就没了。' },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Base
+  title="二维码美化教程：换个颜色、定好尺寸，1 分钟生成能扫的二维码"
+  description="手把手教你用解悟 AI 二维码美化工具生成能扫的二维码：输入链接或文本、选 5 种深色、定容错级别与 200–800px 尺寸，6 步下载 PNG，免费免注册、本地生成不上传。"
+  activeNav="guides"
+  canonical={canonical}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/guides/">教程</a> / 二维码美化教程</div>
+
+  <article class="article">
+    <h1>二维码美化教程：换个颜色、定好尺寸，1 分钟生成能扫的二维码</h1>
+    <p class="meta">工具教程 · 2026-12-24 · 对应工具：<a href="/tools/qr-beautify/">二维码美化</a></p>
+
+    <p>海报、名片、菜单、活动报名页，处处都要放二维码。默认的黑白方块虽然能扫，却和画面格格不入；随手找个在线生成器，又怕链接被偷偷加了跳转、扫出来不是自己的页面。</p>
+    <p>解悟 AI 的二维码美化工具解决这两件事：输入链接或文本，选一种深色、定好尺寸，一键下载 PNG。全程在浏览器本地生成，不上传服务器，你输入的内容不会离开自己的电脑。免费免注册，下面一步步来。</p>
+    <figure>
+      <img src="/images/guides/qr-beautify-guide/qr-beautify-sample.svg" alt="五种前景色的二维码示意" width="900" height="300" loading="lazy" />
+      <figcaption>五种颜色都是深色——这不是偷懒，而是为了保证扫描成功率，原因第 3 步细说。图中五个二维码都是真码，扫任意一个都能打开工具页，可以当场验证。</figcaption>
+    </figure>
+
+    <h2>开始之前，准备好要编码的内容</h2>
+    <ol>
+      <li><b>链接</b>：最常见的用法。把完整链接准备好，带上 <code>https://</code>，比如你的店铺页、报名表、公众号文章地址。</li>
+      <li><b>纯文本</b>：也可以直接编码一段文字，比如 Wi-Fi 密码、联系方式、活动说明。扫码后手机会直接显示这段文字。</li>
+    </ol>
+    <p>内容越短，二维码的格子越疏、越好扫。链接特别长时，先用短链服务缩短再生成，效果明显更好。</p>
+
+    <h2>操作步骤</h2>
+    <figure>
+      <img src="/images/guides/qr-beautify-guide/qr-beautify-flow.svg" alt="二维码美化五步流程" loading="lazy" />
+    </figure>
+
+    <h3>第 1 步：打开二维码美化工具</h3>
+    <p>打开解悟 AI 首页，进工具箱点“二维码美化”，或直接访问 <a href="/tools/qr-beautify/">jiewuai.com/tools/qr-beautify/</a>。左侧是控制面板，右侧是实时预览，不用注册登录。</p>
+
+    <h3>第 2 步：输入二维码内容</h3>
+    <p>在“二维码内容”里填入你的链接或文本，替换掉默认的示例链接。输入后右侧预览立刻更新。</p>
+    <p>注意检查两件事：链接有没有带 <code>https://</code>（不带的话有些扫码工具会把它当纯文本，不跳转）；有没有多复制进空格或换行。生成后一定要实测（第 6 步），扫出来对不对，一测便知。</p>
+
+    <h3>第 3 步：选前景颜色</h3>
+    <p>一共有 5 种：经典黑、深蓝、墨绿、深紫、深红。按画面气质选：正式场合用经典黑，科技、教育类用深蓝，餐饮、环保用墨绿，活动、促销用深红。</p>
+    <p>为什么只有深色？二维码靠“深色格子 vs 白色背景”的对比度被识别，颜色越浅、越接近白色，手机摄像头越容易认错。浅粉、浅黄这类好看但扫不出的颜色，工具干脆不提供——美化的前提是能扫。</p>
+
+    <h3>第 4 步：选容错级别</h3>
+    <p>容错级别决定二维码被遮挡、磨损一部分时还能不能扫出来：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>级别</th><th>可容忍损坏</th><th>适合场景</th></tr></thead>
+        <tbody>
+          <tr><td>L (7%)</td><td>约 7%</td><td>纯屏幕展示，画面干净</td></tr>
+          <tr><td>M (15%)</td><td>约 15%</td><td>默认选项，大多数场景够用</td></tr>
+          <tr><td>Q (25%)</td><td>约 25%</td><td>印刷品、户外张贴，可能磨损</td></tr>
+          <tr><td>H (30%)</td><td>约 30%</td><td>预计会被遮挡或贴纸覆盖时</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>拿不准就用默认的 M。要提醒的是：容错级别越高，格子越密；内容又长又选 H，格子会密到小尺寸下很难扫。印刷张贴选 Q、屏幕展示选 M，是比较稳妥的搭配。</p>
+
+    <h3>第 5 步：定尺寸</h3>
+    <p>拖动尺寸滑杆，范围 200–800px，默认 400px。按用途选：</p>
+    <ol>
+      <li><b>屏幕展示</b>（网页、PPT、朋友圈图）：400px 足够。</li>
+      <li><b>印刷</b>（海报、名片、桌牌）：直接拉到 800px，打印出来边缘才锐利；宁大勿小，缩小不糊，放大必糊。</li>
+      <li><b>贴进其他图片里</b>：先想好它在成品图里占多大，按那个尺寸的 2 倍生成，缩放后依然清晰。</li>
+    </ol>
+
+    <h3>第 6 步：下载并实测</h3>
+    <p>点“下载二维码”，得到一张 PNG 图片（文件名 qrcode.png），背景是纯白、四周留有白色边距——这个边距叫“静区”，是扫码识别必需的，裁图时不要把白边裁掉。</p>
+    <p>最后一步千万别省：用手机相机（不要只用微信扫一扫）对着成品扫一次，确认能识别、打开的是正确页面。尤其是印刷前，先打印一张小样实测再批量印，避免整批报废。</p>
+
+    <h2>常见问题</h2>
+    <p><b>问：扫不出来怎么办？</b></p>
+    <p>先查三件事：颜色是不是太浅（换回经典黑试）、尺寸是不是太小（放大到 800px 重新生成）、白边静区是不是被裁掉了。三样都正常还扫不出，多半是内容太长格子太密，缩短链接再试。</p>
+    <p><b>问：二维码会过期吗？</b></p>
+    <p>不会。工具生成的是静态二维码，内容直接编码在格子里，没有中间跳转、没有有效期；只要链接本身还有效，码就一直能用。反过来说，内容印错了也改不了，只能重新生成——这也是实测那一步不能省的原因。</p>
+    <p><b>问：输入的内容会被上传吗？</b></p>
+    <p>不会。生成全程在浏览器本地完成，关掉页面内容就没了，适合放内部链接、Wi-Fi 密码这类不想交给第三方生成器的内容。</p>
+
+    <h2>小结</h2>
+    <p>打开工具 → 输入链接 → 选深色 → 容错选 M（印刷选 Q）→ 尺寸按用途定（印刷 800px）→ 下载后手机实测。六步不到一分钟，得到一张和画面搭、又保证能扫的二维码。记住两条底线：颜色要深、白边别裁，扫码成功率就有保障。</p>
+    <p>工具入口：<a href="/tools/qr-beautify/">二维码美化</a>。站内还有<a href="/guides/wechat-image-guide/">引流图生成器完全教程</a>和<a href="/guides/xhs-cover-guide/">小红书封面生成教程</a>，做私域引流和笔记封面时可以一起用。</p>
+  </article>
+</Base>
+
+<style>
+  .article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 24px;
+  }
+  .article h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 12px 0 10px;
+  }
+  .article .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  .article h2 {
+    font-size: 21px;
+    margin: 36px 0 14px;
+  }
+  .article h3 {
+    font-size: 17px;
+    margin: 28px 0 10px;
+  }
+  .article p,
+  .article li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .article p {
+    margin: 0 0 14px;
+  }
+  .article b {
+    color: var(--fg);
+  }
+  .article ol {
+    padding-left: 22px;
+    margin: 0 0 14px;
+  }
+  .article figure {
+    margin: 20px 0;
+    text-align: center;
+  }
+  .article figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .article figure img.dm-shot {
+    max-width: 360px;
+  }
+  .article figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+  .article .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+  .article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .article th,
+  .article td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    line-height: 1.7;
+  }
+  .article th {
+    background: var(--card);
+    color: var(--fg);
+  }
+  .article td {
+    color: var(--muted);
+  }
+  .article hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 32px 0 18px;
+  }
+  .article .next-note {
+    font-size: 14px;
+  }
+</style>
