@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "圣诞礼物挑好了，结账却卡住了",
+    "body": [
+      "圣诞节，给爱诗的朋友挑礼物，预算 50 美元含运费。我让 Muse 去挑，它逐本看评论、运费和价格，推荐了两本诗集，另外两本一本主题太沉、一本送达太晚，都搁置了。挑得比我自己还认真。结果最后卡在真人验证，结账没完成，礼物没买成。研究满分，付款零分，这点倒也诚实。",
+      "今天另外两个真实案例也很有意思：",
+      "💊 我发了两张叶黄素照片让它找最低价。名字相近、成分不同的产品，它不会硬说是同一款；确认不了，就明说确认不了。找最低价之前，它先对照了成分。",
+      "✈️ 我把租车、酒店和演唱会的确认邮件转寄给 Muse，它整理进日历、设好提醒，还更新了首尔行程表，并且发现我的还车时间与下一站重叠。撞期这种事，自己最容易看漏。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-25/cover.jpg",
+        "alt": "圣诞礼物挑好了，结账却卡住了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-25/card1.jpg",
+        "alt": "圣诞礼物挑好了，结账却卡住了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-25/card2.jpg",
+        "alt": "找最低价之前，它先对照成分"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-25/card3.jpg",
+        "alt": "转寄确认邮件，它发现行程撞了"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "inc-holiday-gift-books",
+        "note": "第 54 期，轮换",
+        "original": "https://www.inc.com/aaron-mok/openai-dots-meta-muse-holiday-shopping-checkout/91442398",
+        "musewins": "https://musewins.dev/cases/inc-holiday-gift-books/"
+      },
+      {
+        "slug": "kimkwanyeong-lutein-ingredients",
+        "note": "第 55 期，轮换",
+        "original": "https://www.threads.com/@kimkwanyeong/post/Dg196-WCWIb",
+        "musewins": "https://musewins.dev/cases/kimkwanyeong-lutein-ingredients/"
+      },
+      {
+        "slug": "mkfung-seoul-trip-email-calendar",
+        "note": "第 56 期，轮换",
+        "original": "https://www.threads.com/@mkfungmk/post/Dg5DoegjgLz",
+        "musewins": "https://musewins.dev/cases/mkfung-seoul-trip-email-calendar/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "比完四台显示器，它劝我先别买",
     "body": [
