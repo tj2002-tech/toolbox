@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "他放弃了，票却被悄悄留住了",
+    "body": [
+      "让他帮忙抢颁奖礼门票，刷了一小时，双方都没进去。再试时已经全部售罄——它却悄悄留住了一张 1,680 港元的票，停在填资料页等他接手。放弃之后，还有它在排队。",
+      "今天另外两个真实案例也很有意思：",
+      "💰 政府保管着 1,200 多美元无人认领款。它把申领拆成两份，避开公证门槛，钱追回来了；同时还清掉数千封邮件，在电话队列里等客服。",
+      "📧 用了一周，晨间简报它来写，喜欢的艺人和球队它来追踪，邮箱里 22,000 封推广邮件一并清理干净。",
+      "你最想让 Muse 替你排队等的一件事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-26/cover.jpg",
+        "alt": "他放弃了，票却被悄悄留住了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-26/card1.jpg",
+        "alt": "他放弃了，票却被悄悄留住了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-26/card2.jpg",
+        "alt": "政府保管的钱，拆开申领追回来"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-26/card3.jpg",
+        "alt": "一周清掉 22,000 封推广邮件"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "mc-ngan-ticket-held-1680",
+        "note": "第 58 期",
+        "original": "https://www.threads.com/@mc.ngan/post/Dg9XXU8Ixnt",
+        "musewins": "https://musewins.dev/cases/mc-ngan-ticket-held-1680/"
+      },
+      {
+        "slug": "bob-rockhill-unclaimed-money-split-claim",
+        "note": "第 58 期",
+        "original": "https://www.facebook.com/groups/1711103633717037/permalink/1737605731066827/",
+        "musewins": "https://musewins.dev/cases/bob-rockhill-unclaimed-money-split-claim/"
+      },
+      {
+        "slug": "kronos138-22000-promo-emails-cleaned",
+        "note": "第 58 期",
+        "original": "https://www.threads.com/@kronos138/post/Dg9YsaridDX",
+        "musewins": "https://musewins.dev/cases/kronos138-22000-promo-emails-cleaned/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "圣诞礼物挑好了，结账却卡住了",
     "body": [
@@ -892,6 +948,665 @@
         "note": "第 52 期 S14，VERBATIM",
         "original": "https://www.facebook.com/afuwang/posts/pfbid0vSHW6BVVpUKCwXp2e72D3kd4kZRyr9LhBk21UbXnckdLmaQoB8mUWA6zXQr8b6hkl",
         "musewins": "https://musewins.dev/cases/afuwang-car-wash-refund-300/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "搁置三个月的索赔，一天搞定",
+    "body": [
+      "女儿一份自九月起就搁置的犯罪受害者索赔，Muse 助手 Baxter 一天之内帮她找到、填好搬迁和误工费表格，还把表格和账单直接发给了总检察长——全程只用手机。",
+      "今天另外三个真实案例也很有意思：",
+      "💻 早上只说了一句“把博客站部署上线”，Muse 自己去 Vercel 和 Firebase 各搭了一个站，首页、文章页、站点地图、RSS 全套生成，还顺手过了搜索验证，全程没动一下鼠标。",
+      "📬 他把 Muse 当成一个中央中枢在用：今天早上只用 Muse 就发了邮件和短信、写了笔记、分析了音频、剪了视频，工作流的上下文全都在。",
+      "🏆 用了 Muse 两周，他参加了十几个黑客松。本以为是个更聪明的聊天机器人，结果更像一位速度极快、从不睡觉的初级同事——会动手做东西、会自查，还会在他不在的时候继续干活。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-09/cover.jpg",
+        "alt": "搁置三个月的索赔，一天搞定"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-09/card1.jpg",
+        "alt": "一句话，两个网站同时上线"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-09/card2.jpg",
+        "alt": "一个中枢，管完整个上午"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-09/card3.jpg",
+        "alt": "十四天，十几个黑客松"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "kandy-frazier-baxter-claim",
+        "note": "第 51 期 S01，封面/标题案例，VERBATIM",
+        "original": "https://www.facebook.com/100081161650947/posts/pfbid02nWBVRtFjKmqR2Lkndwvk5J5PjeHFp5x2CGz5zjRFJnK6gi9daDoLhARjW2n9HpjFl/",
+        "musewins": "https://musewins.dev/cases/kandy-frazier-baxter-claim/"
+      },
+      {
+        "slug": "zengguoquan-blog-deploy",
+        "note": "第 51 期 S03，VERBATIM",
+        "original": "https://www.threads.com/@blzgq1990/post/DgsxxYhj5tb",
+        "musewins": "https://musewins.dev/cases/zengguoquan-blog-deploy/"
+      },
+      {
+        "slug": "pauljhulford-central-hub",
+        "note": "第 51 期 S11，VERBATIM",
+        "original": "https://www.threads.com/@pauljhulford/post/DgpoAhmDYeK",
+        "musewins": "https://musewins.dev/cases/pauljhulford-central-hub/"
+      },
+      {
+        "slug": "c-medium-two-weeks",
+        "note": "第 51 期 S16，VERBATIM",
+        "original": "https://medium.com/@c1714340392/muse-is-not-a-chatbot-heres-what-it-actually-did-for-me-in-two-weeks-784cf8590ca4",
+        "musewins": "https://musewins.dev/cases/c-medium-two-weeks/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "2000条收藏，变成旅行清单",
+    "body": [
+      "她把 2000 条 Instagram 收藏交给 Muse，只留旅行地点、按城市分组、去掉已关的店，得到一份 212 个地点、14 座城市、3 趟周末行程的旅行清单。",
+      "今天另外三个真实案例也很有意思：",
+      "👩‍💼 64 岁的居家创业者花一小时配好 Muse，每天早上自动扫群组找求助、按她的语气起草回复，还跟踪待跟进的人，她只负责最后批准，没她点头什么都发不出去。",
+      "🛠️ 在宅工作的治疗师 12 月 1 日开始用 Muse，6 天里把搁置多年的内容做成商品发售，还和 Muse 一起做了 App、贴纸和表情包，统一了 36 篇文章的导语。",
+      "🏨 日本用户让 Muse 每天三次检查福冈热门酒店和指定理发师的空位，一有空位立刻通知，不用自己反复刷网站。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-08/cover.jpg",
+        "alt": "2000条收藏，变成旅行清单"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-08/card1.jpg",
+        "alt": "64 岁，她让 Muse 替她管每个早晨"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-08/card2.jpg",
+        "alt": "6 天，搁置多年的副业终于开卖了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-08/card3.jpg",
+        "alt": "酒店空房，一天查三次等它开"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "sydney-amber-travel-bucket-list",
+        "note": "第 50 期 S7，封面/标题案例，VERBATIM；212/14/3 数字来自视频画面",
+        "original": "https://www.instagram.com/reel/DgqgMn_B2Zg/",
+        "musewins": "https://musewins.dev/cases/sydney-amber-travel-bucket-list/"
+      },
+      {
+        "slug": "alice-iverson-morning-assistant",
+        "note": "第 50 期 S1，VERBATIM",
+        "original": "https://www.facebook.com/groups/smallbusinessownerandentrepreneurs/permalink/1485735627017016/",
+        "musewins": "https://musewins.dev/cases/alice-iverson-morning-assistant/"
+      },
+      {
+        "slug": "aya-six-days-muse",
+        "note": "第 50 期 S13，SUMMARY，日文原帖转述，站内已删邀请码",
+        "original": "https://note.com/pure_22/n/n0739c02b7b6a",
+        "musewins": "https://musewins.dev/cases/aya-six-days-muse/"
+      },
+      {
+        "slug": "talloween-hotel-watchdog",
+        "note": "第 50 期 S12，VERBATIM，日文原帖",
+        "original": "https://www.threads.com/@talloween/post/Dgo9f9cjji0",
+        "musewins": "https://musewins.dev/cases/talloween-hotel-watchdog/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "900 的酒店，Muse 帮她 550 拿下",
+    "body": [
+      "第一次用 Muse，她让它找了个去景点方便、1 千以内的酒店，结果它推荐的那家去官网订正好赶上黑五活动，本来 900 的酒店 550 拿下，位置也特别好。",
+      "今天另外三个真实案例也很有意思：",
+      "🎄 十年离谱的圣诞清单，今年变成了一个真正的网站：飘雪、圣诞音乐、100 多件礼物，还有搜索功能和自己的域名，音乐坏了 Muse 还顺手修好了。",
+      "✈️ 旅行前的待办清单乱成一团，她拍张照片发给 Muse，就变成逐日计划和打包清单，打包时一项一项打勾，10 分满分，零压力。",
+      "🤖 他让 Muse 在 Spaces 里建了个赛博朋克风的总部：每个项目各有房间，墙上是真实的进度看板，书架上每完成一个任务就多一件奖杯，扫一眼 5 秒就知道进度。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-07/cover.jpg",
+        "alt": "900 的酒店，Muse 帮她 550 拿下"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-07/card1.jpg",
+        "alt": "十年离谱圣诞清单，今年变成真网站"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-07/card2.jpg",
+        "alt": "一张乱糟糟清单的照片，变成了逐日旅行计划"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-07/card3.jpg",
+        "alt": "他给自己的 Muse 建了个赛博朋克总部"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "ov-kooo-hotel-550",
+        "note": "第 49 期 S3，封面/标题案例，VERBATIM",
+        "original": "https://www.threads.com/@foryuii_/post/DgmXIqTEZvv",
+        "musewins": "https://musewins.dev/cases/ov-kooo-hotel-550/"
+      },
+      {
+        "slug": "bart-christmas-list-website",
+        "note": "第 49 期 S10，VERBATIM",
+        "original": "https://www.allthingsmuse.com/articles/my-christmas-list-is-a-website-now/",
+        "musewins": "https://musewins.dev/cases/bart-christmas-list-website/"
+      },
+      {
+        "slug": "ekaterina-trip-list-photo",
+        "note": "第 49 期 S7，VERBATIM",
+        "original": "https://www.instagram.com/reel/Dgl4BT9Mx27/",
+        "musewins": "https://musewins.dev/cases/ekaterina-trip-list-photo/"
+      },
+      {
+        "slug": "mike-joblonski-cyberpunk-hq",
+        "note": "第 49 期 S1，VERBATIM",
+        "original": "https://www.facebook.com/groups/museagentusers/permalink/1183130111326506/",
+        "musewins": "https://musewins.dev/cases/mike-joblonski-cyberpunk-hq/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "只给一份设计书，Muse 建出新闻 App",
+    "body": [
+      "他只给 Muse 一份设计书，没有程序，它就从零写出一个个人新闻 App、组装起来：每小时聚合新闻、8 个分类，海外新闻译成日文，超过 48 小时的旧闻自动消失。",
+      "今天另外三个真实案例也很有意思：",
+      "👀 全盲的米歇尔让 Muse 把世界读给她听：朗读邮件和文档、描述送货照片，再以纯文本返回，屏幕阅读器可以直接读出来。",
+      "💰 安德烈让 Muse 核对停电补偿、起草索赔申请，又发现美术馆折扣码失效、起草退款邮件获批，一共省了 £122。",
+      "🎮 他想让 AI 助手实时看着游戏画面、边解说边一起玩：Muse 以每秒 1 帧看着画面，实时解说了约 2 小时，只用了约 500 万 token。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-06/cover.jpg",
+        "alt": "只给一份设计书，Muse 建出新闻 App（只给一份设计书，Muse 建出新闻 App）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-06/card1.jpg",
+        "alt": "全盲的她，让 Muse 把世界读给她听（全盲的她，让 Muse 把世界读给她听）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-06/card2.jpg",
+        "alt": "停电索赔、博物馆退款，Muse 帮他省了 £122（停电索赔、博物馆退款，Muse 帮他省了 £122）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-06/card3.jpg",
+        "alt": "Muse 成了他的游戏实况解说员（Muse 成了他的游戏实况解说员）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "fujikawa-muse-news-app",
+        "note": "第 48 期 S1，封面/标题案例，VERBATIM",
+        "original": "https://www.facebook.com/869745499/posts/pfbid0JDje3tipMnpvkGVB95qv5y9AeLYHd5RC3AKdeYKXsQBxo5DoD1E81QZwVmUbf6cNl/",
+        "musewins": "https://musewins.dev/cases/fujikawa-muse-news-app/"
+      },
+      {
+        "slug": "michelle-blind-muse-reader",
+        "note": "第 48 期 S4，VERBATIM",
+        "original": "https://www.facebook.com/groups/1605364189743865/permalink/4920015958278655/",
+        "musewins": "https://musewins.dev/cases/michelle-blind-muse-reader/"
+      },
+      {
+        "slug": "andrei-122-compensation-claims",
+        "note": "第 48 期 S7，VERBATIM",
+        "original": "https://www.threads.com/@gn0me/post/Dgi8FUxiMCk",
+        "musewins": "https://musewins.dev/cases/andrei-122-compensation-claims/"
+      },
+      {
+        "slug": "core-lab-game-commentator",
+        "note": "第 48 期 S3，VERBATIM",
+        "original": "https://qiita.com/Gratin_FTS/items/47ea6349665f345352d1",
+        "musewins": "https://musewins.dev/cases/core-lab-game-commentator/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Muse 打电话问贴纸报价",
+    "body": [
+      "他的 Muse 让电话智能体给两家印刷店打电话问贴纸报价：一家说「不做贴纸」就挂了电话，另一家报价 100 张 75 美元；比价之后，300 张 225 美元易货成交，是他第一笔易货购买。",
+      "今天另外三个真实案例也很有意思：",
+      "💰 Bob 把收件箱交给 Muse 清理，Muse 从一张 70 美元衬衫收据和一封同款降价广告里发现了 price match 的机会，一句话术拿回 54.11 美元退款；又用它取消一个订阅、谈低另一个，一年省约 500 美元。",
+      "🛒 记者把黑五购物清单交给 Muse，16 分钟结账反复要验证码和信用卡 CVV，订单最终还是失败了；后来买 AirPods 的尝试还让她疑似被沃尔玛拉黑——不过价格监测确实有效。",
+      "🐕 用了 Muse 两个月，最打动他的不是它多聪明，而是它真的记得上下文：一整份企划改三版都不歪，半夜赶工不用自己对照前后文，省下的时间都拿去陪柴犬睡觉了。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-05/cover.jpg",
+        "alt": "Muse 打电话问贴纸报价（Muse 打电话问贴纸报价）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-05/card1.jpg",
+        "alt": "收件箱里翻出 54.11 美元（收件箱里翻出 54.11 美元）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-05/card2.jpg",
+        "alt": "黑五清单交给 Muse，结账失败了（黑五清单交给 Muse，结账失败了）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-05/card3.jpg",
+        "alt": "用了两个月，最打动他的是记忆（用了两个月，最打动他的是记忆）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "muse-phone-calls-print-shops",
+        "note": "第 47 期 S1，封面/标题案例，VERBATIM",
+        "original": "https://allaboutmuse.com/how-to/muse-phone-calls/",
+        "musewins": "https://musewins.dev/cases/muse-phone-calls-print-shops/"
+      },
+      {
+        "slug": "bob-lindsey-price-match-refund",
+        "note": "第 47 期 S2，VERBATIM",
+        "original": "https://www.nprillinois.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up",
+        "musewins": "https://musewins.dev/cases/bob-lindsey-price-match-refund/"
+      },
+      {
+        "slug": "muse-failed-black-friday-walmart-test",
+        "note": "第 47 期 S3，VERBATIM",
+        "original": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "musewins": "https://musewins.dev/cases/muse-failed-black-friday-walmart-test/"
+      },
+      {
+        "slug": "shibaba-context-memory",
+        "note": "第 47 期 S4，VERBATIM",
+        "original": "https://www.threads.com/@shibaba19932026/post/Dgei6wUm7HJ",
+        "musewins": "https://musewins.dev/cases/shibaba-context-memory/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "地方议员把一整天工作交给 Muse",
+    "body": [
+      "一位地方议员把一整天的工作都交给了 Muse：确认邮件、核对日程和交货时间、查库存、做儿童讲解视频，还帮忙拦垃圾邮件——他还坦言，这篇文章本身也是 Muse 写的。",
+      "今天另外三个真实案例也很有意思：",
+      "💼 给 Muse 布置了 5 项真实业务任务——回 WhatsApp 客户、排一周内容、做 5 页 PPT、整理日程，全部当场完成；结论是日常工作它是出色助手，但做决定的还是人。",
+      "💅 美甲店的库存管理现在交给 AI 秘书：往期订货邮件直接变成台账，发一句「快没了」就进订货单，断货前还会提醒她。",
+      "⏱️ 她向 Muse 要了个习惯养成 App，约 15 分钟就做好了自己的任务管理器，细到每个细节都能按喜好设定，好玩到她正考虑把主力 Notion 整个搬过去。",
+      "你最想让 Muse 替你办的一件小事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-04/cover.jpg",
+        "alt": "地方议员整天靠 Muse 工作（地方议员把一整天工作交给 Muse）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-04/card1.jpg",
+        "alt": "5 项真实业务任务当场全部完成（5 项真实业务任务，当场全部完成）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-04/card2.jpg",
+        "alt": "美甲店库存交给 Muse 管（美甲店库存，交给 Muse 管）"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-04/card3.jpg",
+        "alt": "想要个习惯 App，15 分钟就有了（想要个习惯 App，15 分钟就有了）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "councilor-daily-work-with-muse",
+        "note": "第 46 期，封面/标题案例，VERBATIM",
+        "original": "https://www.facebook.com/masanobu.ohta.5/posts/pfbid025iU9dp4xGQ7aeHQTnS6gowBhDzu5R7aJU4MEL1h45yjp8exNMaDFNvuMXTs5Hkfyl",
+        "musewins": "https://musewins.dev/cases/councilor-daily-work-with-muse/"
+      },
+      {
+        "slug": "five-real-business-tasks-test",
+        "note": "第 46 期，VERBATIM",
+        "original": "https://www.instagram.com/reel/DggU2XhtKyU/",
+        "musewins": "https://musewins.dev/cases/five-real-business-tasks-test/"
+      },
+      {
+        "slug": "nail-salon-inventory-ledger",
+        "note": "第 46 期，VERBATIM",
+        "original": "https://www.instagram.com/reel/DggbUZxO-ZA/",
+        "musewins": "https://musewins.dev/cases/nail-salon-inventory-ledger/"
+      },
+      {
+        "slug": "habit-task-app-in-15-minutes",
+        "note": "第 46 期，VERBATIM",
+        "original": "https://www.instagram.com/reel/DgewGmAyuH2/",
+        "musewins": "https://musewins.dev/cases/habit-task-app-in-15-minutes/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "title": "机票省 1 千，保险省 1 万",
+    "body": [
+      "一篇帖子汇总了 Meta 员工用 Muse 省下的钱：马尔代夫机票省了 1 千美元，房屋保险从 45k 降到 35k，还省了请室内设计师的钱。一对夫妻装修，要给设计师发设计简报——让 Muse 做了个滑动表决的小应用，只有两人都右滑的设计才收进共享合集，再提炼成书面简报。",
+      "今天另外两个真实案例也很有意思：",
+      "📬 他刚上手 Muse 两小时，Gmail 里收到 Google 地图评价通知，Muse 主动确认，连回复文案都想好了。",
+      "🎨 涂色书快出版了——在 Muse 助手的帮助下，工作更聪明、而不是更辛苦。",
+      "你最想让 AI 助手替你省下的一笔钱是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#省钱小技巧",
+      "#效率工具",
+      "#涂色书"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-11-22/cover.jpg",
+        "alt": "橙色机器人递机票和房子钥匙给一对夫妻，背景是海滩和小房子，桌上有色卡（机票省 1 千，保险省 1 万）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-22/card1.jpg",
+        "alt": "夫妻一起在两块大手机屏上滑动室内设计图，橙色机器人把两人都喜欢的收进共享板（机票省 1 千，保险省 1 万）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-22/card2.jpg",
+        "alt": "橙色助手在桌前看笔记本上的地图评价通知，起草一封客气的回信（上手两小时，Muse 代回地图评价）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-22/card3.jpg",
+        "alt": "作者在桌前给圣诞狗狗涂色书上色，橙色机器人递来一张涂好的成品页（涂色书快出版了，Muse 助手帮忙）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "ric-r2-design-brief-app",
+        "note": "第 34 期，封面/标题案例，VERBATIM",
+        "original": "https://www.threads.com/@ric.r2/post/DgBVE2NASJp",
+        "musewins": "https://musewins.dev/cases/ric-r2-design-brief-app/"
+      },
+      {
+        "slug": "taichi-muse-gmail-reviews",
+        "note": "第 34 期，VERBATIM",
+        "original": "https://www.threads.com/@taichi_webpro/post/Df_qTOcE1MI",
+        "musewins": "https://musewins.dev/cases/taichi-muse-gmail-reviews/"
+      },
+      {
+        "slug": "mandy-coloring-book-muse",
+        "note": "第 34 期，VERBATIM",
+        "original": "https://www.instagram.com/reel/Df-iD8BucmZ/",
+        "musewins": "https://musewins.dev/cases/mandy-coloring-book-muse/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "title": "他只给 AI 派了一项工作",
+    "body": [
+      "他不想把邮箱和日历接进 AI，只给 Muse 派了一项工作：把已有的播客节目剪成社交短片。第一次尝试磕磕绊绊——下载出问题、字幕不同步，但一条带品牌包装的短片还是在他批准后发出去了。",
+      "今天另外两个真实案例也很有意思：",
+      "🚗 他坐在车里吃东西，Muse“Kai”把一周的活全包了：品牌跟进、数据分析，还按他的要求画了超级英雄头像。",
+      "📬 诗人的演出邀约一多，收件箱就乱了套。Muse 帮他分拣邮件，再按手头的时间排好优先级——10 分钟还是一小时，都有计划。",
+      "你最想让 AI 助手替你做的一件事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#播客剪辑",
+      "#效率工具",
+      "#收件箱整理"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-11-21/cover.jpg",
+        "alt": "橙色机器人递一张任务卡给拿话筒的播客主，桌上有胶片与剪刀（他只给 AI 派了一项工作）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-21/card1.jpg",
+        "alt": "毛茸茸橙色助手剪胶片，播客主竖大拇指点头（只派一项工作，还得他批准才发）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-21/card2.jpg",
+        "alt": "车里吃三明治的男人，笔记本电脑上是图表，机器人拿面具和文件夹（坐在车里吃东西，Muse 把周报包了）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-21/card3.jpg",
+        "alt": "舞台上的诗人，机器人把信件分进一大一小两个托盘，墙上有钟（诗人让 Muse 分拣演出邀约邮件）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "ai-operators-muse-social-clips",
+        "note": "第 33 期，封面/标题案例，VERBATIM",
+        "original": "https://www.youtube.com/watch?v=V82wK-6MESk",
+        "musewins": "https://musewins.dev/cases/ai-operators-muse-social-clips/"
+      },
+      {
+        "slug": "damarlynn-bell-kai-weekly",
+        "note": "第 33 期，SUMMARY",
+        "original": "https://www.instagram.com/reel/Df-eOHQt1GV/",
+        "musewins": "https://musewins.dev/cases/damarlynn-bell-kai-weekly/"
+      },
+      {
+        "slug": "jeronimo-speaks-email-triage",
+        "note": "第 33 期，SUMMARY",
+        "original": "https://www.instagram.com/reel/Df-cZ6xMmJj/",
+        "musewins": "https://musewins.dev/cases/jeronimo-speaks-email-triage/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "title": "让 AI 去赚钱，两周赚了 50 美分",
+    "body": [
+      "我让我的 AI 智能体去尽可能多地赚钱。先让它在 Polymarket 上替我交易，两周后我发财了——50 美分。转挖私信里溜走的线索、约上销售电话，效果好得多。",
+      "今天另外两个真实案例也很有意思：",
+      "💸 她买东西、订旅行从不付全价。问 Muse 要最优价和返现，在一个回答里拿到——目前已攒下 404.20 美元。",
+      "🎄 他请自己的个人智能体 Alfred 找 50 美元以内、用心的圣诞礼物，正好赶上黑色星期五：整理好的建议、价格跟踪，还有一份盯着折扣的带日期清单。",
+      "你最想让 AI 助手替你做的事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#省钱小技巧",
+      "#圣诞礼物",
+      "#效率工具"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-11-20/cover.jpg",
+        "alt": "侦探小鸟 + 放大镜 + 聊天气泡 + 机器人（让 AI 赚钱，两周 50 美分）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-20/card1.jpg",
+        "alt": "侦探帽小鸟 + 放大镜 + 电话 + 日历（挖私信找线索）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-20/card2.jpg",
+        "alt": "小鸟购物袋 + 金币 + 存钱罐（从不付全价）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-20/card3.jpg",
+        "alt": "小鸟包圣诞礼物 + 圣诞树 + 热可可（全家圣诞礼物）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "brandon-carter-dm-leads",
+        "note": "第 32 期，封面/标题案例",
+        "original": "https://www.instagram.com/reel/Df7zNdDgPUc/",
+        "musewins": "https://musewins.dev/cases/brandon-carter-dm-leads/"
+      },
+      {
+        "slug": "zixin-shopback-deals",
+        "note": "第 32 期",
+        "original": "https://www.instagram.com/reel/Df6zZRgA8Ij/",
+        "musewins": "https://musewins.dev/cases/zixin-shopback-deals/"
+      },
+      {
+        "slug": "evan-barbosa-alfred-gifts",
+        "note": "第 32 期",
+        "original": "https://www.instagram.com/reel/Df7mu_gM1-E/",
+        "musewins": "https://musewins.dev/cases/evan-barbosa-alfred-gifts/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "两年被遗忘的订阅，Muse全找出来了",
+    "body": [
+      "承认这件事让我难为情：过去两年里，我在完全不知情的情况下为被遗忘的订阅付了数千美元。他的 Muse 助手 Finch 通过只读方式接通银行，审计了两年对账单，找出了重复扣费、不用了的流媒体和他以为已经取消的订阅；每次取消都由他亲自批准。",
+      "今天另外两个真实案例也很有意思：",
+      "🎬 他给自己的 Muse Lily 一个点子——一辆喷气动力的半挂卡车肆虐一个安静的街区，风格致敬《Christine》和《The Car》。到早上结束时，她已经写好剧本、生成片段、指导配音、剪辑成片并检查了成品：一支一分钟的恐怖预告片。",
+      "🌳 没有任何建站经验，他请自己的 Muse Vincent 找到缺失的资料、设计、搭建并托管一个家谱网站——利用三天业余时间就完成了，专用 Space 作后端，留言本代替了分析数据。",
+      "你最想让 AI 助手替你做的事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#省钱小技巧",
+      "#AI日常"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-11-19/cover.jpg",
+        "alt": "小鸟助手 + 放大镜 + 账单卷轴（两年被遗忘的订阅）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-19/card1.jpg",
+        "alt": "侦探帽小鸟 + 放大镜 + 圈出的账单（Finch 查订阅）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-19/card2.jpg",
+        "alt": "喷气半挂卡车 + 安静街区 + 相机 + 场记板（恐怖预告片）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-19/card3.jpg",
+        "alt": "笔记本家谱树 + 绿植 + 咖啡（家谱网站）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "finch-subscriptions-2285",
+        "note": "第 23 期，封面/标题案例",
+        "original": "https://www.instagram.com/reel/Dfhfu1-hqZn/",
+        "musewins": "https://musewins.dev/cases/finch-subscriptions-2285/"
+      },
+      {
+        "slug": "lily-horror-trailer",
+        "note": "第 27 期",
+        "original": "https://www.reddit.com/r/MuseAgent/comments/1xwamc9/muse_creating_movie_trailers/",
+        "musewins": "https://musewins.dev/cases/lily-horror-trailer/"
+      },
+      {
+        "slug": "family-tree-website-vincent",
+        "note": "第 27 期",
+        "original": "https://www.reddit.com/r/MuseAgent/comments/1xvwt20/i_used_meta_muse_to_create_and_host_an_entire/",
+        "musewins": "https://musewins.dev/cases/family-tree-website-vincent/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "大象助手一个月帮她省了 2000 美元",
+    "body": [
+      "她给 Muse 起了个名字，叫大象 Ernesto。不到一个月，它主动发现了一笔 80 美元的重复扣费、重排积分策略免费订到 800 美元的机票、提醒她发出一笔被遗忘的 400 美元发票、督促她完成一门已付费 100 美元却没打开的网课，还取消了每年 300 美元不用的健身房会员——一共省了近 2000 美元，多数事都不是她主动要求的。",
+      "今天另外两个真实案例也很有意思：",
+      "🐍 他怀念简单的日子，于是给老诺基亚重做了经典贪吃蛇：在手机上的 J2ME Loader 里跑，绿屏、方向键、最高分保存全都在，只用了一个 AI 助手的一点帮助。",
+      "🚗 代客泊车因为他只有手机钥匙而拒收了他的车，可停车费已经付了。Muse 第一次退款电话因信息不足失败，回来问了他几个问题，再打第二次——全额退款获批，他不用听等待音乐。",
+      "你最想让 AI 助手替你做的事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#省钱小技巧",
+      "#怀旧游戏",
+      "#AI日常"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-11-15/cover.jpg",
+        "alt": "大象助手 + 账单 + 放大镜（大象助手省钱）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-15/card1.jpg",
+        "alt": "大象助手圈出重复扣费（省钱明细）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-15/card2.jpg",
+        "alt": "复古绿屏手机 + 贪吃蛇（老诺基亚贪吃蛇）"
+      },
+      {
+        "src": "/images/muse-daily/2026-11-15/card3.jpg",
+        "alt": "电动车 + 代客泊车 + 退款单（停车费退款）"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "ernesto-saved-2000",
+        "note": "第 23 期，封面/标题案例",
+        "original": "https://www.facebook.com/reel/1620740293162472/",
+        "musewins": "https://musewins.dev/cases/ernesto-saved-2000/"
+      },
+      {
+        "slug": "j2me-snake-game",
+        "note": "第 26 期",
+        "original": "https://www.reddit.com/r/MuseAgent/comments/1xvankg/i_built_j2me_classic_snake_game_using_muse/",
+        "musewins": "https://musewins.dev/cases/j2me-snake-game/"
+      },
+      {
+        "slug": "tesla-parking-refund",
+        "note": "第 5 期",
+        "original": "https://x.com/kylemissionai/status/2113022477152776628",
+        "musewins": "https://musewins.dev/cases/tesla-parking-refund/"
       }
     ]
   }
