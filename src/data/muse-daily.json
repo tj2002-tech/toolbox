@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "它说 19 点下雨，19 点真下了",
+    "body": [
+      "在法国，它帮我找了一家有鱼也有素食的餐厅，订好位、发来地图。菜单上三文鱼排中间几乎没熟，它用法语请服务员转告厨师完全做熟。去餐厅路上还要走 15 分钟，它打电话预警 19:00 会下雨，问要不要叫出租车。19:00，雨真的开始下了。",
+      "今天另外两个真实案例也很有意思：",
+      "🎮 用 Muse 五天，做了两款游戏：一款互动短剧已经做到第 10 集，另一款是二手翻新模拟器。它写程式、配音、改 bug，还每天扫机会、晚上回报。不是只会聊天。",
+      "📚 把一篇英文文章传给它，请它教小孩背。它做成了漫画、听写和视频，分段教，朗读还特别好听——自制点读包都可以了。",
+      "你最想让 Muse 提前替你预警的一件事是什么？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-27/cover.jpg",
+        "alt": "它说 19 点下雨，19 点真下了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-27/card1.jpg",
+        "alt": "它说 19 点下雨，19 点真下了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-27/card2.jpg",
+        "alt": "五天，做了两款游戏"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-27/card3.jpg",
+        "alt": "一篇英文文章进去，一堂课出来"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "neil-cooper-france-restaurant-rain-warning",
+        "note": "第 58 期，轮换",
+        "original": "https://www.facebook.com/neil.cooper.963/posts/pfbid02YSGyydkJCAYgD73yHozUA8Fz9PJSn5A5x9hdoRkaGAbttTkpyoFZMfNeQRpFgsgul",
+        "musewins": "https://musewins.dev/cases/neil-cooper-france-restaurant-rain-warning/"
+      },
+      {
+        "slug": "wowolin5-two-games-five-days",
+        "note": "第 58 期，轮换",
+        "original": "https://www.threads.com/@wowolin5/post/Dg96WGake-G",
+        "musewins": "https://musewins.dev/cases/wowolin5-two-games-five-days/"
+      },
+      {
+        "slug": "samiewei-english-article-kid-lesson",
+        "note": "第 58 期，轮换",
+        "original": "https://www.threads.com/@samiewei/post/Dg9p3FDmPxf",
+        "musewins": "https://musewins.dev/cases/samiewei-english-article-kid-lesson/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "他放弃了，票却被悄悄留住了",
     "body": [
