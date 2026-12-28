@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "海底捞不用排队，预约也抢到了",
+    "body": [
+      "周末带娃出去吃饭，它提前把位订好——海底捞、寿司店，穿过排长队的人直接进店，孩子高兴坏了。",
+      "更难的是一个海外行政预约，名额很难抢。她让它每 5 分钟查一次有没有放号，有空位立刻通知——很快就抢到了。",
+      "今天另外两个真实案例：",
+      "📧 391 封未读邮件，它扫完挑出真正重要的：隐私通知、登录提醒；推广邮件单独分好，先问要不要删，不擅自做主。还自己注册并测试了一个 API key。",
+      "🍽️ 发点餐链接，说点一份饺子，不到 3 分钟下单完成。用英文说不吃猪肉、预算内选，它配好四样；还记得四小时前说过不能吃蛋，主动问要不要继续。",
+      "你最想把哪件排队、盯号的麻烦事交给它？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-28/card1.jpg",
+        "alt": "海底捞不用排队，预约也抢到了"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-28/card2.jpg",
+        "alt": "391 封未读邮件，它挑出重要的"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-28/card3.jpg",
+        "alt": "3 分钟，饺子点好了"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "abbie-tam-restaurant-queue-appointment-watch",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@abbienew/post/Dg_uxu4kSw1",
+        "musewins": "https://musewins.dev/cases/abbie-tam-restaurant-queue-appointment-watch/"
+      },
+      {
+        "slug": "fuqiang-muse-stocks-inbox-api-key-health",
+        "note": "第 59 期",
+        "original": "https://dev.to/fuqiang513026123afk/meta-muse-shi-ce-rang-ge-ren-ai-zhi-neng-ti-bang-wo-cheng-pan-zheng-li-you-xiang-jian-api-key-43hh",
+        "musewins": "https://musewins.dev/cases/fuqiang-muse-stocks-inbox-api-key-health/"
+      },
+      {
+        "slug": "poscube-muse-restaurant-mobile-order-test",
+        "note": "第 59 期",
+        "original": "https://pos-cube.com/inshoku-keiei/trend/muse-restaurant-order-reservation/",
+        "musewins": "https://musewins.dev/cases/poscube-muse-restaurant-mobile-order-test/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "它说 19 点下雨，19 点真下了",
     "body": [
