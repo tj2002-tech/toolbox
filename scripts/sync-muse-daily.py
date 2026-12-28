@@ -15,7 +15,7 @@ DATA = ROOT / "src/data/muse-daily.json"
 IMG = ROOT / "public/images/muse-daily"
 
 def section(md, name):
-    m = re.search(rf"^## {name}\s*\n(.*?)(?=^## |\Z)", md, re.M | re.S)
+    m = re.search(rf"^## {name}(?:（[^）]*）)?\s*\n(.*?)(?=^## |\Z)", md, re.M | re.S)
     return m.group(1).strip() if m else ""
 
 def pack_dir(d):
@@ -32,7 +32,7 @@ def parse_pack(d):
     img_titles = {}
     for line in section(md, "图片").splitlines():
         m = re.match(r"- (\w+)\.jpg — (.+)", line.strip())
-        if m: img_titles[m.group(1)] = m.group(2).strip()
+        if m: img_titles[m.group(1)] = re.sub(r"（封面）$", "", m.group(2).strip())
     cases = []
     for line in section(md, "案例").splitlines():
         m = re.match(r"- ([\w-]+)（(.+)）", line.strip())
@@ -43,8 +43,12 @@ def main():
     last = None
     if "--last" in sys.argv:
         last = int(sys.argv[sys.argv.index("--last") + 1])
+    # 2026-12-28+ packs are 3 images (card1 doubles as cover, no cover.jpg);
+    # older packs keep the cover requirement so pre-pilot packs stay excluded.
     dates = sorted({p.name[:10] for p in PACKS.glob("*-xiaohongshu")
-                    if (p / "copy_xiaohongshu.md").exists() and (p / "cover.jpg").exists()})
+                    if (p / "copy_xiaohongshu.md").exists()
+                    and ((p / "cover.jpg").exists()
+                         or (p.name[:10] >= "2026-12-28" and (p / "card1.jpg").exists()))})
     if last: dates = dates[-last:]
     pub = {e["id"]: e["url"] for e in json.loads(PUBLISHED.read_text())["published"]}
     entries, missing = [], []
