@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "它管了日常一半，还管蚂蚁窝",
+    "body": [
+      "他不是程序员，却给自己的 Muse 取名 Agent J——现在它管了他日常的一半。",
+      "盯收件箱，警告截止日和合同；提醒预约、吃药，甚至喂蚂蚁窝；还帮他剪预告短片，现在正照着他上班时用手机发的截图，一步步一起做一款游戏。",
+      "今天另外两个真实案例：",
+      "👶 两个小孩的妈妈怕的不是忙，是事情散落各处。她和 Muse 做了专属看板：今日行程与未来三天事项、包裹期限、宝宝三餐与购物清单、家庭待办都在一处，她留言打勾，Muse 再更新。",
+      "🎰 每天最难是「这餐吃什么」。他做了美食口袋名单，台湾、日本、中国三份分开，只收推荐店家逐篇查证，营业灯号即时显示；勾选几间，拉霸决定今晚吃哪家。",
+      "你最想把日常的哪一半交给它？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-29/card1.jpg",
+        "alt": "它管了日常一半，还管蚂蚁窝"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-29/card2.jpg",
+        "alt": "两个小孩的事，都在一处"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-29/card3.jpg",
+        "alt": "今晚吃什么，拉霸来决定"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "daniel-leroy-agent-j-half-routine",
+        "note": "第 59 期",
+        "original": "https://www.facebook.com/groups/1625655219228182/permalink/1717565810037122/",
+        "musewins": "https://musewins.dev/cases/daniel-leroy-agent-j-half-routine/"
+      },
+      {
+        "slug": "mikiki-muse-dash-two-kids",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@miki4maggie/post/DhB6GC5jOt2",
+        "musewins": "https://musewins.dev/cases/mikiki-muse-dash-two-kids/"
+      },
+      {
+        "slug": "kch-food-pocket-list-slot",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@kch_1975/post/DhA96XtjFDS",
+        "musewins": "https://musewins.dev/cases/kch-food-pocket-list-slot/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "海底捞不用排队，预约也抢到了",
     "body": [
