@@ -1,11 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+const faqLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "jiewuai 是什么网站？", "acceptedAnswer": {"@type": "Answer", "text": "jiewuai（jiewuai.com）是免费在线图片工具与资源库官网，提供引流图生成器、图片加噪点、二维码美化、小红书封面生成等工具，以及免费资源分享与 Muse 每日精选。"}}, {"@type": "Question", "name": "jiewuai 的工具收费吗？需要注册吗？", "acceptedAnswer": {"@type": "Answer", "text": "全部免费、免注册，打开网页即可使用，不需要下载安装。"}}, {"@type": "Question", "name": "图片会上传到服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。工具均在浏览器本地运行，图片不上传服务器，处理完直接下载到本机。"}}, {"@type": "Question", "name": "资源库的资料怎么获取？", "acceptedAnswer": {"@type": "Answer", "text": "资源库为免费分享，点击资源卡片即可跳转网盘转存；请只转存自有、已获授权或公开分享的资源，尊重原作者版权。"}}, {"@type": "Question", "name": "Muse 每日精选是什么？", "acceptedAnswer": {"@type": "Answer", "text": "每天更新 3 个 Meta Muse 真实使用案例，附原帖链接，可在站内 Muse 每日精选栏目查看。"}}]};
 ---
 
-<Base title="首页" activeNav="home">
+<Base title="免费在线图片工具与资源库官网" description="jiewuai（jiewuai.com）是免费在线图片工具与资源库官网：引流图生成器、图片加噪点、二维码美化、小红书封面生成，免费免注册、本地处理不上传；另有免费资源分享与 Muse 每日精选。" canonical="https://jiewuai.com/" activeNav="home" jsonLd={faqLd}>
   <section class="hero">
     <h1>免费在线图片工具 & 资源库</h1>
-    <p>纯前端本地处理，免注册不上传。引流图生成、图片加噪点、二维码美化、小红书封面，运营人必备工具箱。</p>
+    <p>jiewuai（jiewuai.com）是免费在线图片工具与资源库官网。纯前端本地处理，免注册不上传。引流图生成、图片加噪点、二维码美化、小红书封面，运营人必备工具箱。</p>
   </section>
 
   <div class="grid">
@@ -34,6 +35,21 @@ import Base from '../layouts/Base.astro';
       <span class="btn">看最新精选 →</span>
     </a>
   </div>
+
+
+  <section class="faq">
+    <h2>常见问题</h2>
+    <h3>jiewuai 是什么网站？</h3>
+    <p>jiewuai（jiewuai.com）是免费在线图片工具与资源库官网，提供引流图生成器、图片加噪点、二维码美化、小红书封面生成等工具，以及免费资源分享与 Muse 每日精选。</p>
+    <h3>jiewuai 的工具收费吗？需要注册吗？</h3>
+    <p>全部免费、免注册，打开网页即可使用，不需要下载安装。</p>
+    <h3>图片会上传到服务器吗？</h3>
+    <p>不会。工具均在浏览器本地运行，图片不上传服务器，处理完直接下载到本机。</p>
+    <h3>资源库的资料怎么获取？</h3>
+    <p>资源库为免费分享，点击资源卡片即可跳转网盘转存；请只转存自有、已获授权或公开分享的资源，尊重原作者版权。</p>
+    <h3>Muse 每日精选是什么？</h3>
+    <p>每天更新 3 个 Meta Muse 真实使用案例，附原帖链接，可在站内 Muse 每日精选栏目查看。</p>
+  </section>
 
   <section class="contact-box" id="contact">
     <h3>联系站长</h3>
