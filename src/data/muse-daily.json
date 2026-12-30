@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "距下一站还有27,154步",
+    "body": [
+      "她把每天的步数，变成了一场环日旅行。",
+      "一站一站往前走：现在到大原站，距下一站胜浦还有 27,154 步；站与站之间，每天还有旅途事件。走路不再只是数字，是在地图上一点点前进。",
+      "今天另外两个真实案例：",
+      "🎮 方块风三国遇上暗黑奇幻——他用 Muse 做了一款浏览器多人连线生存游戏，点开直接玩、不用下载，空手打树做木剑、采集装备，100 人同场上生存排行榜。",
+      "🎧 「只要纯器乐」——她把 Muse 和音乐服务连上，一句话要一张只有鱼韵乐团纯器乐的专辑，它秒就做好了，正中 90 年代电子乐迷的下怀。",
+      "你会把步数变成一场什么旅行？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#生活妙招"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-30/card1.jpg",
+        "alt": "距下一站还有27,154步"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-30/card2.jpg",
+        "alt": "方块三国遇上暗黑奇幻"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-30/card3.jpg",
+        "alt": "只要纯器乐，秒做一张专辑"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "kurashi-walking-japan-sugoroku",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@kurashi_memo_1/post/DhAiJwCEXZM",
+        "musewins": "https://musewins.dev/cases/kurashi-walking-japan-sugoroku/"
+      },
+      {
+        "slug": "liu-guanmin-multiplayer-survival-game",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@liukuna/post/DhBGiZ_E92F",
+        "musewins": "https://musewins.dev/cases/liu-guanmin-multiplayer-survival-game/"
+      },
+      {
+        "slug": "makiko-sakanaction-instrumental-album",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@makiko_75/post/DhBzygWmPFq",
+        "musewins": "https://musewins.dev/cases/makiko-sakanaction-instrumental-album/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "它管了日常一半，还管蚂蚁窝",
     "body": [
