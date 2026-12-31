@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="900" height="220" fill="#eff6ff"/>
+<text x="450" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">图片加噪点五步</text>
+<rect x="28" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="102" y="112" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e40af">1 上传图片</text>
+<text x="102" y="142" text-anchor="middle" font-size="15" fill="#6b7280">本地处理</text>
+<text x="190" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="204" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="278" y="112" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e40af">2 调噪点强度</text>
+<text x="278" y="142" text-anchor="middle" font-size="15" fill="#6b7280">默认 30%</text>
+<text x="366" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="380" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="454" y="112" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e40af">3 调干扰线</text>
+<text x="454" y="142" text-anchor="middle" font-size="15" fill="#6b7280">默认 20%</text>
+<text x="542" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="556" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="630" y="112" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e40af">4 选线条颜色</text>
+<text x="630" y="142" text-anchor="middle" font-size="15" fill="#6b7280">随机/深/浅</text>
+<text x="718" y="126" text-anchor="middle" font-size="24" fill="#ea580c">›</text>
+<rect x="732" y="72" width="148" height="92" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="806" y="112" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e40af">5 下载 PNG</text>
+<text x="806" y="142" text-anchor="middle" font-size="15" fill="#6b7280">noise-image</text>
+</svg>
