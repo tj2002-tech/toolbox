@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "名片不是收藏品，是采购情报库",
+    "body": [
+      "在营建业工作多年，他收到名片拍照，只是把一张纸变成手机里的一张照片——真要用厂商时，反而找不到人。",
+      "现在他拍下名片传给 Muse：它辨识姓名、公司、职称、电话和邮箱，先查通讯录有没有重复，列出来确认，核准后直接存进去。再补一句在哪里见面、谈过什么，就按时间整理好。",
+      "他说：名片不是收藏品，是采购的情报库。急着询价时，能马上找到对的人、记得上次谈到哪里，才是真本事。",
+      "今天另外两个真实案例：",
+      "✈️ 台湾免费开放一周，他拿来规划行程、搜机票饭店，还做了一张米其林美食地图网页、设每日提醒监控；一句话做的语言学习小游戏，耗不到 1%。",
+      "🧸 她给儿子做了个玩具管理应用：输入玩具名字就能挑照片，不用每次搜图再截图，喜好度、类别、备注都能加，爷爷奶奶选礼物时也方便。",
+      "你的名片都躺在哪里？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#职场效率"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2026-12-31/card1.jpg",
+        "alt": "名片不是收藏品，是采购情报库"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-31/card2.jpg",
+        "alt": "免费一周，玩出米其林地图"
+      },
+      {
+        "src": "/images/muse-daily/2026-12-31/card3.jpg",
+        "alt": "输入玩具名，就能挑照片"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "michael-huang-business-card-intelligence",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@814678m/post/Dg_w4vDgK2H",
+        "musewins": "https://musewins.dev/cases/michael-huang-business-card-intelligence/"
+      },
+      {
+        "slug": "tingjie-chen-taiwan-free-week-travel",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@tingjie_chen_71/post/DhA1J0eH3dD",
+        "musewins": "https://musewins.dev/cases/tingjie-chen-taiwan-free-week-travel/"
+      },
+      {
+        "slug": "non-son-toy-manager-app",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@non.cocoron/post/DhASrDskggr",
+        "musewins": "https://musewins.dev/cases/non-son-toy-manager-app/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "距下一站还有27,154步",
     "body": [
