@@ -1,0 +1,215 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const canonical = 'https://jiewuai.com/guides/image-noise-guide/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: '图片加噪点教程：给图片加一层颗粒和干扰线，降低被机器识别的概率',
+      description: '手把手教你用解悟 AI 图片加噪点工具处理图片：上传图片、调噪点强度与干扰线密度、选线条颜色，5 步下载 PNG，免费免注册、本地处理不上传。',
+      datePublished: '2026-12-31',
+      dateModified: '2026-12-31',
+      inLanguage: 'zh-CN',
+      mainEntityOfPage: canonical,
+      author: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      publisher: { '@type': 'Organization', name: 'jiewuai', url: 'https://jiewuai.com/' },
+      image: 'https://jiewuai.com/images/guides/image-noise-guide/image-noise-sample.svg',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '加了噪点就一定不会被识别吗？',
+          acceptedAnswer: { '@type': 'Answer', text: '不能保证。噪点和干扰线是降低机器识别概率、提高识别成本，不是隐身。强度越高干扰越强，但人眼也越累——在两者之间取平衡，才是这个工具的正确用法。另外请遵守各平台规则，不要用它绕过平台明确禁止的内容限制。' },
+        },
+        {
+          '@type': 'Question',
+          name: '图片会被压缩变糊吗？',
+          acceptedAnswer: { '@type': 'Answer', text: '工具按原图尺寸输出 PNG，不缩放、不裁剪；变“糊”的感觉来自噪点本身。想要更清晰，就把噪点强度调低。' },
+        },
+        {
+          '@type': 'Question',
+          name: '上传的图片会被保存吗？',
+          acceptedAnswer: { '@type': 'Answer', text: '不会。全程在浏览器本地运行，没有上传这一步，适合处理不想外传的图片。' },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Base
+  title="图片加噪点教程：给图片加一层颗粒和干扰线，降低被机器识别的概率"
+  description="手把手教你用解悟 AI 图片加噪点工具处理图片：上传图片、调噪点强度与干扰线密度、选线条颜色，5 步下载 PNG，免费免注册、本地处理不上传。"
+  activeNav="guides"
+  canonical={canonical}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <div class="breadcrumb"><a href="/">首页</a> / <a href="/guides/">教程</a> / 图片加噪点教程</div>
+
+  <article class="article">
+    <h1>图片加噪点教程：给图片加一层颗粒和干扰线，降低被机器识别的概率</h1>
+    <p class="meta">工具教程 · 2026-12-31 · 对应工具：<a href="/tools/image-noise/">图片加噪点</a></p>
+
+    <p>有些图片你希望人能看清，却不想让机器一眼读懂：比如带联系方式的图、带文字说明的截图，平台的 OCR（文字识别）扫一遍就能把里面的字提取出来。给图片加一层噪点颗粒、再叠几条半透明干扰线，肉眼阅读几乎不受影响，机器识别的难度却明显上升。</p>
+    <p>解悟 AI 的图片加噪点工具就是做这件事的：上传图片，拖两个滑杆、选一种线条颜色，下载 PNG。全程在浏览器本地处理，不上传服务器，免费免注册。下面一步步来。</p>
+    <figure>
+      <img src="/images/guides/image-noise-guide/image-noise-sample.svg" alt="原图、加噪点、噪点加干扰线三档效果示意" width="900" height="340" loading="lazy" />
+      <figcaption>效果示意：从左到右干扰逐级加强。目标不是把图弄花，而是卡在“人看得清、机器读不准”的那一档，具体怎么调第 2、3 步细说。</figcaption>
+    </figure>
+
+    <h2>开始之前，先想清楚两件事</h2>
+    <ol>
+      <li><b>这张图主要给人看，还是也要让机器扫？</b> 如果图里有二维码、条形码需要被扫出来，噪点和干扰线会同样干扰扫码——这类图要么别加，要么只加很轻的一层并实测扫码。</li>
+      <li><b>原图留好备份。</b> 处理后的图片是另存为新文件，原图不会被改动；但下载后别覆盖原图，方便调得不满意时重来。</li>
+    </ol>
+
+    <h2>操作步骤</h2>
+    <figure>
+      <img src="/images/guides/image-noise-guide/image-noise-flow.svg" alt="图片加噪点五步流程" loading="lazy" />
+    </figure>
+
+    <h3>第 1 步：打开工具并上传图片</h3>
+    <p>打开解悟 AI 首页，进工具箱点“图片加噪点”，或直接访问 <a href="/tools/image-noise/">jiewuai.com/tools/image-noise/</a>。点“上传图片”选择你要处理的图，上传后预览区立刻显示加了默认干扰的效果，下载按钮也随之可用。</p>
+    <p>图片只在你的浏览器里处理，不会上传到任何服务器，关掉页面就没了。带联系方式、内部截图这类不想交给第三方网站的图片，用本地处理更放心。</p>
+
+    <h3>第 2 步：调噪点强度</h3>
+    <p>“噪点强度”滑杆范围 0–100%，默认 30%。它控制的是整张图每个像素的明暗抖动幅度：数值越大，颗粒越粗、画面越“脏”。</p>
+    <ul>
+      <li><b>10–20%</b>：轻微颗粒，几乎看不出处理痕迹，适合只想轻度干扰的图。</li>
+      <li><b>30% 左右（默认）</b>：颗粒明显但文字依然清楚，大多数场景从这里开始试。</li>
+      <li><b>50% 以上</b>：画面明显粗糙，小字开始吃力；除非确实需要强干扰，否则别拉这么高。</li>
+    </ul>
+    <p>判断标准很简单：把预览放大到实际发送尺寸，你自己读起来不费劲，就是上限。</p>
+
+    <h3>第 3 步：调干扰线密度</h3>
+    <p>“干扰线密度”滑杆同样是 0–100%，默认 20%。它控制叠加在图上的半透明斜线数量：密度越高，线越多。</p>
+    <p>干扰线对 OCR 的干扰方式和噪点不同：噪点是让每个字“发毛”，干扰线是横穿文字、破坏笔画的完整形状。两者叠加通常比单加一种更有效。建议先把噪点定在 30% 左右，再从 20% 起慢慢加线，边加边看预览。</p>
+    <p>如果你的图本身线条就多（比如表格、线稿），干扰线容易和原图混成一团，这时可以把密度降到 10% 以下、靠噪点为主。</p>
+
+    <h3>第 4 步：选干扰线颜色</h3>
+    <p>一共三种：随机颜色、深色、浅色。</p>
+    <ul>
+      <li><b>随机颜色</b>：每条线颜色不同，干扰最强，适合底色单一的图。</li>
+      <li><b>深色</b>：线条偏黑灰，适合浅色底图，画面看起来更克制。</li>
+      <li><b>浅色</b>：线条偏白，适合深色底图；用在浅底图上几乎看不见，等于白加。</li>
+    </ul>
+    <p>一个小提醒：每次拖动滑杆或切换颜色，噪点和干扰线都会重新随机生成一版。所以看到一版顺眼的就先下载，别指望拖回去还能找回刚才那一版。</p>
+
+    <h3>第 5 步：下载并检查</h3>
+    <p>点“下载图片”，得到一张 PNG（文件名 noise-image.png），尺寸和原图一致。下载后做两项检查：</p>
+    <ol>
+      <li><b>自己读一遍</b>：在手机上打开成品图，确认关键文字、数字一眼能看清，没有被线条正好划掉关键笔画——如果划到了，回到工具里随便动一下滑杆换一版再下载。</li>
+      <li><b>该扫的还能扫</b>：图里如果有二维码，用手机实测一次能不能扫出来，扫不出就降噪点和线密度重做。</li>
+    </ol>
+
+    <h2>常见问题</h2>
+    <p><b>问：加了噪点就一定不会被识别吗？</b></p>
+    <p>不能保证。噪点和干扰线是降低机器识别概率、提高识别成本，不是隐身。强度越高干扰越强，但人眼也越累——在两者之间取平衡，才是这个工具的正确用法。另外请遵守各平台规则，不要用它绕过平台明确禁止的内容限制。</p>
+    <p><b>问：图片会被压缩变糊吗？</b></p>
+    <p>工具按原图尺寸输出 PNG，不缩放、不裁剪；变“糊”的感觉来自噪点本身。想要更清晰，就把噪点强度调低。</p>
+    <p><b>问：上传的图片会被保存吗？</b></p>
+    <p>不会。全程在浏览器本地运行，没有上传这一步，适合处理不想外传的图片。</p>
+
+    <h2>小结</h2>
+    <p>上传图片 → 噪点先用默认 30% → 干扰线从 20% 起加 → 颜色按底色选（浅底深色、深底浅色、想强干扰用随机）→ 下载后自己读一遍、该扫的实测。记住一条原则：以“人看得清”为上限往下调，而不是以“机器读不出”为目标往上拉。</p>
+    <p>工具入口：<a href="/tools/image-noise/">图片加噪点</a>。站内还有<a href="/guides/wechat-image-guide/">引流图生成器完全教程</a>、<a href="/guides/xhs-cover-guide/">小红书封面生成教程</a>和<a href="/guides/qr-beautify-guide/">二维码美化教程</a>，四个工具教程到这里就齐了，做图时可以搭配着用。</p>
+  </article>
+</Base>
+
+<style>
+  .article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 24px;
+  }
+  .article h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 12px 0 10px;
+  }
+  .article .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  .article h2 {
+    font-size: 21px;
+    margin: 36px 0 14px;
+  }
+  .article h3 {
+    font-size: 17px;
+    margin: 28px 0 10px;
+  }
+  .article p,
+  .article li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .article p {
+    margin: 0 0 14px;
+  }
+  .article b {
+    color: var(--fg);
+  }
+  .article ol,
+  .article ul {
+    padding-left: 22px;
+    margin: 0 0 14px;
+  }
+  .article figure {
+    margin: 20px 0;
+    text-align: center;
+  }
+  .article figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .article figure img.dm-shot {
+    max-width: 360px;
+  }
+  .article figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+  .article .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+  .article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .article th,
+  .article td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    line-height: 1.7;
+  }
+  .article th {
+    background: var(--card);
+    color: var(--fg);
+  }
+  .article td {
+    color: var(--muted);
+  }
+  .article hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 32px 0 18px;
+  }
+  .article .next-note {
+    font-size: 14px;
+  }
+</style>
