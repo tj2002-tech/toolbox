@@ -1,5 +1,59 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "这瓶酱到底开了多久？",
+    "body": [
+      "从冰箱拿出酱汁，想不起是什么时候开封的——这瓶到底还能不能吃？",
+      "她让 Muse 做了一个调味料管理应用：从选项里选好调味料，填入开封日和容器上的赏味期限，就能一览已经过了多少天。",
+      "连开封后能放多久，它都查了厂家的说明填进去，可以按商品修改，也能打开参照的页面。她说：不只是做画面，连里面要放的信息都备齐了；是个小小的工具，但相当满意。",
+      "今天另外两个真实案例：",
+      "📔 商店里的头痛应用试了一圈，这个功能想要、那个不需要、这里要是再这样一点就好了——她自称超任性患者，干脆做了自己的头痛日记，手机版、通知都能讲究，下一个在做服药管理。",
+      "🧸 家里的书和玩具越来越多，她做了小小玩具图书馆：点书背封面会抽出来，玩具一格格放在拱门柜里，附适合年龄与玩法，右下角还有小帮手帮忙搜寻。",
+      "你冰箱里最久的一瓶酱，开了多久了？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#厨房收纳"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2027-01-01/card1.jpg",
+        "alt": "这瓶酱到底开了多久？"
+      },
+      {
+        "src": "/images/muse-daily/2027-01-01/card2.jpg",
+        "alt": "商店应用都不合，她自己做头痛日记"
+      },
+      {
+        "src": "/images/muse-daily/2027-01-01/card3.jpg",
+        "alt": "小小玩具图书馆，书能从书架抽出来"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "yonnana-condiment-tracker-app",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@yonnana_ai/post/DhB9PXUkcpz",
+        "musewins": "https://musewins.dev/cases/yonnana-condiment-tracker-app/"
+      },
+      {
+        "slug": "akira-custom-headache-diary",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@akr_017/post/DhAsG0Yknka",
+        "musewins": "https://musewins.dev/cases/akira-custom-headache-diary/"
+      },
+      {
+        "slug": "rd-yuan-little-toy-library",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@rd.yuan.lab/post/Dg__NE7k3zY",
+        "musewins": "https://musewins.dev/cases/rd-yuan-little-toy-library/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "名片不是收藏品，是采购情报库",
     "body": [
