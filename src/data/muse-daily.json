@@ -1,5 +1,59 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "保存的帖子，一篇也找不到？",
+    "body": [
+      "有人懂吗！平时保存了很多帖子……好乱，很难找回来。",
+      "所以她又叫 Muse 帮她整理：教学、资源、风格参考都分好了，重要的那些按星就入星星分类，有新保存还会自动入待确认区。她说：不用再大海捞针！",
+      "提醒一句：整理需要关联账号，她建议用不那么重要的号，如果真的很担心就不要用了。",
+      "今天另外两个真实案例：",
+      "🍼 今天吃什么？玩什么好？要带什么来着？育儿就是一连串的小决定。编程知识为零、正在休育儿假的妈妈，从「我已经厌倦做决定了」开始，用 Muse 做了自己专属的育儿管理 App，想尽可能做一个心情好的妈妈。",
+      "🔥 堪培拉一座火柴海报博物馆的馆主说：认识我的伙伴 Muse。自 11 月以来，它帮他做火柴海报百科、堪培拉海报书、博物馆客座海报和留言簿，还检查他的工作、记住重要的事、留意火柴新闻。",
+      "你保存的帖子，还找得回来吗？评论区聊聊。"
+    ],
+    "tags": [
+      "#MetaMuse",
+      "#AI助手",
+      "#效率工具",
+      "#AI日常",
+      "#收藏整理"
+    ],
+    "images": [
+      {
+        "src": "/images/muse-daily/2027-01-02/card1.jpg",
+        "alt": "保存的帖子，一篇也找不到？"
+      },
+      {
+        "src": "/images/muse-daily/2027-01-02/card2.jpg",
+        "alt": "零代码育儿假妈妈，做了自己的育儿 App"
+      },
+      {
+        "src": "/images/muse-daily/2027-01-02/card3.jpg",
+        "alt": "认识我的伙伴 Muse，博物馆背后的助手"
+      }
+    ],
+    "cases": [
+      {
+        "slug": "cango-saved-posts-organized",
+        "note": "第 59 期",
+        "original": "https://www.threads.com/@cango.wtf/post/Dg_-hNunVF5",
+        "musewins": "https://musewins.dev/cases/cango-saved-posts-organized/"
+      },
+      {
+        "slug": "haha-buys-parenting-app-zero-code",
+        "note": "第 58 期",
+        "original": "https://www.threads.com/@haha_buys/post/Dg-FBYNkm6Q",
+        "musewins": "https://musewins.dev/cases/haha-buys-parenting-app-zero-code/"
+      },
+      {
+        "slug": "neil-abbott-redheads-museum-helper",
+        "note": "第 59 期",
+        "original": "https://www.facebook.com/match1970/posts/pfbid0pRFfZa7hJgeFt7Mrzdst4n19owm24k6wtJAeFh2mBJV12fxntu4Y5G5Yppvc3L3Al",
+        "musewins": "https://musewins.dev/cases/neil-abbott-redheads-museum-helper/"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "title": "这瓶酱到底开了多久？",
     "body": [
