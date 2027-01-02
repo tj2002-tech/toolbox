@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+const jsonLd = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "图片加噪点", "url": "https://jiewuai.com/tools/image-noise/", "description": "给图片添加噪点、干扰线，降低被机器识别概率。上传图片即可处理，纯前端本地运行。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "图片加噪点有什么用？", "acceptedAnswer": {"@type": "Answer", "text": "噪点与干扰线会降低图片被机器 OCR 识别文字的概率，肉眼仍可辨认。"}}, {"@type": "Question", "name": "图片会上传服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会，处理在浏览器本地完成，不上传服务器。"}}, {"@type": "Question", "name": "加噪点收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费、免注册，处理完直接下载 PNG。"}}]}];
 ---
 
 <Base
@@ -7,6 +8,7 @@ import Base from '../../../layouts/Base.astro';
   description="给图片添加噪点、干扰线，降低被机器识别概率。上传图片即可处理，纯前端本地运行。"
   activeNav="tools"
   canonical="https://jiewuai.com/tools/image-noise/"
+  jsonLd={jsonLd}
 >
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/tools/">工具箱</a> / 图片加噪点</div>
 
@@ -51,6 +53,15 @@ import Base from '../../../layouts/Base.astro';
       <p class="preview-placeholder" id="placeholder">请先上传一张图片</p>
     </div>
   </div>
+  <section class="faq">
+    <h2>常见问题</h2>
+    <h3>图片加噪点有什么用？</h3>
+    <p>噪点与干扰线会降低图片被机器 OCR 识别文字的概率，肉眼仍可辨认。</p>
+    <h3>图片会上传服务器吗？</h3>
+    <p>不会，处理在浏览器本地完成，不上传服务器。</p>
+    <h3>加噪点收费吗？</h3>
+    <p>免费、免注册，处理完直接下载 PNG。</p>
+  </section>
 </Base>
 
 <script>
