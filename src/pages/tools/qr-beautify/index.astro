@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+const jsonLd = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "二维码美化生成器", "url": "https://jiewuai.com/tools/qr-beautify/", "description": "生成真正可扫描的自定义样式二维码，支持颜色、圆点形状、导出高清PNG。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "美化后的二维码还能扫吗？", "acceptedAnswer": {"@type": "Answer", "text": "能，生成的是标准二维码，可用微信等扫码工具正常扫描，建议导出前先扫一遍确认。"}}, {"@type": "Question", "name": "二维码美化收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费、免注册，可导出高清 PNG。"}}, {"@type": "Question", "name": "可以改二维码颜色和形状吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，支持自定义颜色与圆点形状。"}}]}];
 ---
 
 <Base
@@ -7,6 +8,7 @@ import Base from '../../../layouts/Base.astro';
   description="生成真正可扫描的自定义样式二维码，支持颜色、圆点形状、导出高清PNG。"
   activeNav="tools"
   canonical="https://jiewuai.com/tools/qr-beautify/"
+  jsonLd={jsonLd}
 >
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/tools/">工具箱</a> / 二维码美化</div>
 
@@ -61,6 +63,15 @@ import Base from '../../../layouts/Base.astro';
 
   <!-- CDN 引入 qrcode-generator -->
   <script is:inline src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <section class="faq">
+    <h2>常见问题</h2>
+    <h3>美化后的二维码还能扫吗？</h3>
+    <p>能，生成的是标准二维码，可用微信等扫码工具正常扫描，建议导出前先扫一遍确认。</p>
+    <h3>二维码美化收费吗？</h3>
+    <p>免费、免注册，可导出高清 PNG。</p>
+    <h3>可以改二维码颜色和形状吗？</h3>
+    <p>可以，支持自定义颜色与圆点形状。</p>
+  </section>
 </Base>
 
 <script>
