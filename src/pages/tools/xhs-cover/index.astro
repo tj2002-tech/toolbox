@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+const jsonLd = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "小红书封面生成器", "url": "https://jiewuai.com/tools/xhs-cover/", "description": "3:4比例小红书封面模板，多种风格模板，输入标题选配色一键生成封面图。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小红书封面是什么尺寸？", "acceptedAnswer": {"@type": "Answer", "text": "工具按小红书推荐的 3:4 竖版比例生成封面图。"}}, {"@type": "Question", "name": "封面生成收费吗？需要会设计吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费、免注册，不需要设计基础，输入标题选风格配色即可一键生成。"}}, {"@type": "Question", "name": "生成的封面图会上传吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会，在浏览器本地生成后直接下载。"}}]}];
 ---
 
 <Base
@@ -7,6 +8,7 @@ import Base from '../../../layouts/Base.astro';
   description="3:4比例小红书封面模板，多种风格模板，输入标题选配色一键生成封面图。"
   activeNav="tools"
   canonical="https://jiewuai.com/tools/xhs-cover/"
+  jsonLd={jsonLd}
 >
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/tools/">工具箱</a> / 小红书封面生成</div>
 
@@ -67,6 +69,15 @@ import Base from '../../../layouts/Base.astro';
       <canvas id="preview" width="600" height="800"></canvas>
     </div>
   </div>
+  <section class="faq">
+    <h2>常见问题</h2>
+    <h3>小红书封面是什么尺寸？</h3>
+    <p>工具按小红书推荐的 3:4 竖版比例生成封面图。</p>
+    <h3>封面生成收费吗？需要会设计吗？</h3>
+    <p>免费、免注册，不需要设计基础，输入标题选风格配色即可一键生成。</p>
+    <h3>生成的封面图会上传吗？</h3>
+    <p>不会，在浏览器本地生成后直接下载。</p>
+  </section>
 </Base>
 
 <script>
