@@ -31,3 +31,40 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+# Chinese search/AI crawlers (explicit allow, CN GEO P0)
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: ToutiaoSpider
+Allow: /
+
+User-agent: KimiBot
+Allow: /
+
+User-agent: Kimi-SearchBot
+Allow: /
+
+User-agent: Kimi-User
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: TongyiBot
+Allow: /
