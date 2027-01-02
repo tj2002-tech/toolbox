@@ -1,13 +1,13 @@
-# Jiewuai（解外）
+# 解悟 AI（jiewuai）
 
 > 免费在线图片工具与资源库。图片处理均在浏览器本地完成，不上传服务器。
 
 ## 工具
 
-- [引流图生成器](https://jiewuai.com/tools/wechat-image/)
-- [图片加噪点](https://jiewuai.com/tools/image-noise/)
-- [二维码美化](https://jiewuai.com/tools/qr-beautify/)
-- [小红书封面生成器](https://jiewuai.com/tools/xhs-cover/)
+- [引流图生成器](https://jiewuai.com/tools/wechat-image/)：输入微信号生成带干扰线/噪点的防 OCR 图片，用于小红书、抖音私信引流，免费免注册、本地处理。
+- [图片加噪点](https://jiewuai.com/tools/image-noise/)：给图片添加噪点与干扰线，降低被机器 OCR 识别的概率，纯前端本地运行。
+- [二维码美化](https://jiewuai.com/tools/qr-beautify/)：生成可扫描的彩色圆点二维码，支持颜色与形状自定义，免费导出高清 PNG。
+- [小红书封面生成器](https://jiewuai.com/tools/xhs-cover/)：3:4 小红书封面模板，多种风格配色，输入标题一键生成封面图。
 - [全部工具](https://jiewuai.com/tools/)
 
 ## 资源库
