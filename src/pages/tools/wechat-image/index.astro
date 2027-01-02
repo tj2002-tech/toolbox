@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+const jsonLd = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "引流图生成器", "url": "https://jiewuai.com/tools/wechat-image/", "description": "输入微信号，生成带干扰线/Emoji/噪点的防OCR图片，用于小红书、抖音私信引流。免费免注册，本地处理不上传。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "引流图生成器是免费的吗？需要注册吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费、免注册，打开网页输入微信号即可生成并下载。"}}, {"@type": "Question", "name": "生成的图片会上传服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会，图片在浏览器本地生成，不上传服务器。"}}, {"@type": "Question", "name": "引流图适合用在哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "适合小红书、抖音等平台私信里发送微信号，干扰元素可降低 OCR 文字识别概率。"}}]}];
 ---
 
 <Base
@@ -7,6 +8,7 @@ import Base from '../../../layouts/Base.astro';
   description="输入微信号，生成带干扰线/Emoji/噪点的防OCR图片，用于小红书、抖音私信引流。免费免注册，本地处理不上传。"
   activeNav="tools"
   canonical="https://jiewuai.com/tools/wechat-image/"
+  jsonLd={jsonLd}
 >
   <div class="breadcrumb"><a href="/">首页</a> / <a href="/tools/">工具箱</a> / 引流图生成器</div>
 
@@ -71,6 +73,15 @@ import Base from '../../../layouts/Base.astro';
       <li>满意后点击"下载图片"或"复制图片"</li>
       <li>在微信/小红书聊天框中粘贴发送，添加为表情收藏</li>
     </ol>
+  </section>
+  <section class="faq">
+    <h2>常见问题</h2>
+    <h3>引流图生成器是免费的吗？需要注册吗？</h3>
+    <p>免费、免注册，打开网页输入微信号即可生成并下载。</p>
+    <h3>生成的图片会上传服务器吗？</h3>
+    <p>不会，图片在浏览器本地生成，不上传服务器。</p>
+    <h3>引流图适合用在哪些平台？</h3>
+    <p>适合小红书、抖音等平台私信里发送微信号，干扰元素可降低 OCR 文字识别概率。</p>
   </section>
 </Base>
 
